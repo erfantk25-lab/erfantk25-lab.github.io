@@ -541,3 +541,9 @@ a:focus-visible, button:focus-visible {
   .github-project-grid .project:hover,
   #contact .contact-link:hover { transform: none !important; }
 }
+
+
+/* Requested page background color */
+body {
+  background: #2493bf !important;
+}
