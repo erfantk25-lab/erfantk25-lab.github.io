@@ -574,3 +574,16 @@ a, .text-link, .eyebrow, .tag, .project-index, .course-status, .meta, .section-n
 input, textarea { color: #000000 !important; }
 input::placeholder, textarea::placeholder { color: #666666 !important; }
 ::selection { color: #ffffff; background: #2493bf; }
+
+/* Final text color override: keep all page text black. */
+body, body *:not(svg):not(path):not(img) {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+body .button, body .button *,
+body .button.primary, body .button.primary *,
+body .hero-actions .button, body .hero-actions .button *,
+body .cv-actions .button, body .cv-actions .button * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
