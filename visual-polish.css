@@ -543,7 +543,34 @@ a:focus-visible, button:focus-visible {
 }
 
 
-/* Requested page background color */
-body {
-  background: #2493bf !important;
+
+/* Corrected brand colors: blue primary, black text, white background. */
+:root {
+  --bg: #ffffff; --text: #000000; --surface: #ffffff; --surface-light: #ffffff;
+  --accent: #2493bf; --cyan: #2493bf; --blue: #2493bf;
+  --polish-bg: #ffffff; --polish-panel: #ffffff; --polish-panel-raised: #ffffff;
+  --polish-cyan: #2493bf; --polish-blue: #2493bf; --polish-violet: #2493bf;
+  --polish-gradient: #2493bf;
 }
+html, body { background: #ffffff !important; background-image: none !important; color: #000000 !important; }
+body, body p, body h1, body h2, body h3, body h4, body label, body small,
+body strong, body span, body li, body footer, body .lead, body .muted, body .note { color: #000000; }
+.site-header, .site-header nav, .site-header nav.open, .band, .skill-grid article,
+.project, .github-project-grid .project, .lab-grid .project, .flow-card,
+.cv-panel-minimal, input, textarea, #contact .contact-link,
+#contact .contact-link:hover, footer {
+  background: #ffffff !important; background-image: none !important; color: #000000 !important;
+  border-color: rgba(36,147,191,.28) !important; box-shadow: none;
+}
+.site-header { backdrop-filter: none; }
+a, .text-link, .eyebrow, .tag, .project-index, .course-status, .meta, .section-number,
+.skill-grid article > span, .metrics strong, .contact-grid > div, .contact-grid a,
+#contact .contact-link > svg, .flow-kicker, .flow-number, .flow-check,
+.language-toggle, .menu-button { color: #2493bf !important; }
+#top .hero h1 em, h2 em { color: #2493bf !important; background: none !important; -webkit-text-fill-color: #2493bf !important; }
+.button, .button.primary, .hero-actions .button.primary, .cv-actions .button.primary {
+  background: #2493bf !important; border-color: #2493bf !important; color: #ffffff !important;
+}
+input, textarea { color: #000000 !important; }
+input::placeholder, textarea::placeholder { color: #666666 !important; }
+::selection { color: #ffffff; background: #2493bf; }
