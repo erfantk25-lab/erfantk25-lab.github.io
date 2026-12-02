@@ -1,0 +1,71 @@
+/* Primary brand color override */
+:root {
+  --accent: #2493bf;
+  --blue: #2493bf;
+  --cyan: #2493bf;
+  --polish-cyan: #2493bf;
+  --polish-blue: #2493bf;
+  --polish-violet: #2493bf;
+  --polish-gradient: linear-gradient(112deg, #2493bf 0%, #2493bf 100%);
+}
+a:hover,
+nav a:hover,
+.text-link:hover,
+.eyebrow,
+.tag,
+.project-index,
+.course-status,
+.meta,
+.section-number,
+.availability strong,
+.site-header nav a[aria-current="location"],
+.site-header .logo:hover,
+.site-header > nav a[aria-current="location"] {
+  color: #2493bf;
+}
+.eyebrow span,
+.focus span:before,
+.site-header > nav a[aria-current="location"]::after {
+  background: #2493bf;
+}
+.button,
+.language-toggle,
+.site-header .language-toggle,
+.site-header .menu-button {
+  color: #2493bf;
+  border-color: rgba(36,147,191,.42);
+  background-color: rgba(36,147,191,.07);
+}
+.button.primary,
+.hero-actions .button.primary,
+.cv-panel-minimal .button.primary {
+  color: #071426;
+  background: #2493bf !important;
+  border-color: #2493bf;
+  box-shadow: 0 8px 24px rgba(36,147,191,.16);
+}
+.button.primary:hover,
+.hero-actions .button.primary:hover {
+  color: #071426;
+  background: #36a5d1 !important;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus,
+textarea:focus {
+  outline-color: #2493bf;
+  border-color: #2493bf;
+}
+::selection { color: #071426; background: #2493bf; }
+.flow-card::before { background: #2493bf; }
+.flow-number,
+.github-project-grid .project-index {
+  color: #2493bf;
+  border-color: rgba(36,147,191,.28);
+}
+#contact .contact-link:hover,
+.skill-grid article:hover,
+.project:hover {
+  border-color: rgba(36,147,191,.48) !important;
+}
+#contact .contact-link > svg { color: #2493bf !important; }
