@@ -575,15 +575,34 @@ input, textarea { color: #000000 !important; }
 input::placeholder, textarea::placeholder { color: #666666 !important; }
 ::selection { color: #ffffff; background: #2493bf; }
 
-/* Final text color override: keep all page text black. */
-body, body *:not(svg):not(path):not(img) {
+/* Make secondary / muted copy black while preserving blue accents and button contrast. */
+:root {
+  --muted: #000000 !important;
+  --polish-muted: #000000 !important;
+}
+body p,
+body h1, body h2, body h3, body h4, body h5, body h6,
+body small, body label, body li, body dt, body dd, body figcaption,
+body .lead, body .muted, body .note,
+body .intro-grid p, body .section-heading > p,
+body .skill-grid p, body .skill-grid small,
+body .project p, body .project .note,
+body .lab-grid .project p,
+body .journey-list p, body .cv-panel p,
+body .flow-step-copy small, body .flow-card-heading span,
+body .flow-card-footnote,
+body #contact .contact-note,
+body footer {
   color: #000000 !important;
   -webkit-text-fill-color: #000000 !important;
 }
-body .button, body .button *,
-body .button.primary, body .button.primary *,
-body .hero-actions .button, body .hero-actions .button *,
-body .cv-actions .button, body .cv-actions .button * {
+input, textarea, input::placeholder, textarea::placeholder {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+.button, .button *, .button.primary, .button.primary *,
+.hero-actions .button, .hero-actions .button *,
+.cv-actions .button, .cv-actions .button * {
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
 }
