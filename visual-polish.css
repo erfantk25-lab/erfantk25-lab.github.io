@@ -1258,3 +1258,127 @@ footer .text-link { color:#2493bf !important; font:700 10px var(--mono); }
   .github-project-grid .project:hover,
   #contact .contact-link:hover { transform:none !important; }
 }
+
+/* FINAL READABILITY PASS — no pale text on white, no tiny supporting copy. */
+body, body *:not(svg):not(path):not(img) {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+body p,
+body .lead,
+body .intro-grid p,
+body .section-heading > p,
+body .project > p:not(.tag):not(.project-tech),
+body .lab-grid .project p:not(.tag),
+body .journey-list p,
+body .cv-panel p,
+body #contact .contact-note {
+  color: #000000 !important;
+  font-size: 14px !important;
+  line-height: 1.8 !important;
+}
+body small,
+body .skill-grid article small,
+body .flow-step-copy small,
+body .flow-card-footnote,
+body footer p,
+body #contact .contact-link > span {
+  color: #000000 !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+body h1, body h2, body h3, body h4, body h5, body h6,
+body strong, body li, body label, body figcaption {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+body a:not(.button),
+body .eyebrow,
+body .tag,
+body .project-index,
+body .journey-date,
+body .skill-grid article > span,
+body .text-link,
+body .flow-kicker,
+body .flow-number,
+body .flow-check,
+body .flow-card-bottom span,
+body .availability strong,
+body .contact-note span:first-child,
+body .language-toggle,
+body .menu-button {
+  color: #2493bf !important;
+  -webkit-text-fill-color: #2493bf !important;
+}
+body .site-header > nav a { color: #000000 !important; -webkit-text-fill-color:#000000 !important; }
+body .site-header > nav a:hover,
+body .site-header > nav a[aria-current="location"] {
+  color:#2493bf !important; -webkit-text-fill-color:#2493bf !important;
+}
+body #top .hero h1 em,
+body h2 em,
+body .cv-panel h2 em { color:#2493bf !important; -webkit-text-fill-color:#2493bf !important; }
+body .button,
+body .button:not(.primary),
+body .hero-actions .button:not(.primary),
+body .cv-actions .button:not(.primary) {
+  color:#000000 !important; -webkit-text-fill-color:#000000 !important;
+}
+body .button.primary,
+body .button.primary *,
+body .hero-actions .button.primary,
+body .hero-actions .button.primary *,
+body .cv-actions .button.primary,
+body .cv-actions .button.primary * {
+  color:#ffffff !important; -webkit-text-fill-color:#ffffff !important;
+}
+body #contact .contact-link { color:#000000 !important; -webkit-text-fill-color:#000000 !important; }
+body #contact .contact-link > span { color:#2493bf !important; -webkit-text-fill-color:#2493bf !important; }
+body #contact .contact-link > strong { color:#000000 !important; -webkit-text-fill-color:#000000 !important; }
+body #contact .contact-link > svg,
+body #contact .contact-link > b { color:#2493bf !important; }
+body input, body textarea,
+body input::placeholder, body textarea::placeholder {
+  color:#000000 !important; -webkit-text-fill-color:#000000 !important; opacity:1 !important;
+}
+body .project,
+body .skill-grid article,
+body .lab-grid .project,
+body .cv-panel-minimal,
+body .flow-card,
+body #contact .contact-link {
+  min-width:0;
+}
+body p, body li, body small, body strong, body a, body label {
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+body .github-project-grid .project h3 { font-size:19px !important; line-height:1.35 !important; }
+body .skill-grid article h3,
+body .lab-grid .project h3,
+body .journey-list h3 { font-size:16px !important; line-height:1.4 !important; }
+body .section-heading h2,
+body .intro-grid h2,
+body #contact .contact-heading h2 { line-height:1.18 !important; }
+body .flow-step-copy small { font-size:11px !important; }
+body .site-header > nav a { font-size:11px !important; }
+body .github-project-grid .project-tech span { font-size:12px !important; line-height:1.7 !important; }
+body .contact-link > strong { font-size:12px !important; line-height:1.55 !important; }
+body footer { flex-wrap:wrap; }
+@media (max-width:760px) {
+  body .section-heading > p,
+  body .intro-grid p,
+  body .project > p:not(.tag):not(.project-tech),
+  body .lab-grid .project p:not(.tag),
+  body .journey-list p,
+  body .cv-panel p { font-size:14px !important; }
+  body .skill-grid article small,
+  body .flow-step-copy small,
+  body .flow-card-footnote { font-size:12px !important; }
+}
+@media (max-width:420px) {
+  body .hero-actions .button { font-size:11px !important; }
+  body .flow-card-heading strong { font-size:21px !important; }
+  body .flow-step-copy strong { font-size:12px !important; }
+}
+::selection { color:#ffffff !important; background:#2493bf !important; }
