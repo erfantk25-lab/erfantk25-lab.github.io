@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="320" viewBox="0 0 1500 320" role="img" aria-labelledby="title desc">
+<title id="title">MLOps and CI/CD Pipeline — quality-gated model delivery</title>
+<desc id="desc">A light project banner showing code quality, data validation, model evaluation and container delivery in a connected CI/CD workflow.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef8fd"/></linearGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#2493bf" stroke-opacity=".07"/></pattern>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#2493bf"/></marker>
+</defs>
+<rect width="1500" height="320" rx="26" fill="url(#bg)"/>
+<rect width="1500" height="320" rx="26" fill="url(#grid)"/>
+<path d="M0 278C180 230 330 320 520 278S850 226 1030 266s315 34 470-28v82H0Z" fill="#f4faff" opacity=".9"/>
+<rect x="25" y="24" width="1450" height="272" rx="25" fill="none" stroke="#2493bf" stroke-opacity=".22" stroke-width="2"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+  <text x="72" y="76" font-size="14" font-weight="700" letter-spacing="3" fill="#2493bf">TEAM PROJECT  /  03</text>
+  <text x="68" y="145" font-size="58" font-weight="750" letter-spacing="-1.7" fill="#000000">MLOps &amp; CI/CD</text>
+  <text x="72" y="188" font-size="25" font-weight="500" fill="#000000">Quality-gated model delivery</text>
+  <rect x="72" y="210" width="510" height="2" rx="1" fill="#2493bf" opacity=".8"/>
+  <text x="72" y="246" font-size="18" fill="#000000">Validate  ·  Train  ·  Evaluate  ·  Package</text>
+  <text x="72" y="276" font-size="13" font-weight="650" letter-spacing="1.5" fill="#2493bf">PYTHON  •  GITHUB ACTIONS  •  DOCKER  •  MLFLOW</text>
+  <rect x="690" y="48" width="755" height="224" rx="20" fill="#ffffff" fill-opacity=".85" stroke="#2493bf" stroke-opacity=".28" stroke-width="1.5"/>
+  <g fill="none" stroke="#2493bf" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M850 160H884"/><path d="M1025 160H1059"/><path d="M1200 160H1234"/>
+  </g>
+  <g transform="translate(715 91)">
+    <rect width="135" height="138" rx="14" fill="#f4faff" stroke="#2493bf" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="23" cy="24" r="13" fill="#2493bf"/><text x="23" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">01</text>
+    <path d="M23 58h30M23 69h72M23 80h55" stroke="#2493bf" stroke-width="3" stroke-linecap="round"/>
+    <text x="16" y="108" font-size="14" font-weight="700" fill="#000000">Code quality</text>
+    <text x="16" y="126" font-size="11" fill="#000000">Ruff · pytest</text>
+  </g>
+  <g transform="translate(890 91)">
+    <rect width="135" height="138" rx="14" fill="#f4faff" stroke="#2493bf" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="23" cy="24" r="13" fill="#2493bf"/><text x="23" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">02</text>
+    <path d="M23 59l15 15 31-31M23 85h75" fill="none" stroke="#2493bf" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="16" y="108" font-size="14" font-weight="700" fill="#000000">Data checks</text>
+    <text x="16" y="126" font-size="11" fill="#000000">Pandera</text>
+  </g>
+  <g transform="translate(1065 91)">
+    <rect width="135" height="138" rx="14" fill="#f4faff" stroke="#2493bf" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="23" cy="24" r="13" fill="#2493bf"/><text x="23" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">03</text>
+    <path d="M22 83V67l17-12 17 10 23-22" fill="none" stroke="#2493bf" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="16" y="108" font-size="14" font-weight="700" fill="#000000">Model review</text>
+    <text x="16" y="126" font-size="11" fill="#000000">MLflow</text>
+  </g>
+  <g transform="translate(1240 91)">
+    <rect width="135" height="138" rx="14" fill="#f4faff" stroke="#2493bf" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="23" cy="24" r="13" fill="#2493bf"/><text x="23" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">04</text>
+    <path d="M23 57h42l16 16v22H23Z" fill="none" stroke="#2493bf" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M65 57v17h16" fill="none" stroke="#2493bf" stroke-width="3"/>
+    <text x="16" y="108" font-size="14" font-weight="700" fill="#000000">Delivery</text>
+    <text x="16" y="126" font-size="11" fill="#000000">Docker · GHCR</text>
+  </g>
+</g>
+</svg>
