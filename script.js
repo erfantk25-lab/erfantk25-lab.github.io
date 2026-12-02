@@ -38,6 +38,8 @@
       repository: "Repository ↗", liveCi: "Live CI-status ↗",
       labEyebrow: "04 / MLOPS LAB", labTitle: "Tekniska experiment, <em>öppet dokumenterade.</em>",
       labIntro: "Ett urval av praktiska områden från mina utbildnings- och projektarbeten. Länkarna går till kod och dokumentation så att detaljerna kan granskas.",
+      lab1Desc: "Utforska ett containeriserat FastAPI-flöde för modellservering, med tester, datavalidering och MLflow i projektmiljön.",
+      inspectImplementation: "Granska implementationen ↗",
       lab3Desc: "Ett individuellt projekt som kopplar samman en FastAPI-backend, Streamlit-gränssnitt och modellbaserad prediktion.",
       inspectRepository: "Granska repository ↗",
       journeyEyebrow: "05 / LÄRANDERESA", journeyTitle: "Utvecklas genom att <em>bygga.</em>",
