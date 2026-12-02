@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="320" viewBox="0 0 1500 320" role="img" aria-labelledby="title desc">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f4faff"/><stop offset="1" stop-color="#eef8fd"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2493bf"/><stop offset=".52" stop-color="#2493bf"/><stop offset="1" stop-color="#2493bf"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4faff"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#2493bf" stop-opacity=".38"/><stop offset="1" stop-color="#2493bf" stop-opacity="0"/></radialGradient>
+  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="11"/></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#2493bf" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1500" height="320" rx="26" fill="url(#bg)"/>
+<rect width="1500" height="320" rx="26" fill="url(#grid)"/>
+<ellipse cx="1285" cy="155" rx="310" ry="220" fill="url(#glow)"/>
+<ellipse cx="1150" cy="280" rx="330" ry="95" fill="#2493bf" opacity=".13" filter="url(#softGlow)"/>
+<path d="M0 270C190 210 310 320 510 276S840 205 1010 258s310 42 490-38v100H0Z" fill="#f4faff" opacity=".8"/>
+<path d="M0 285C200 225 330 326 520 285S850 225 1020 270s330 28 480-45" fill="none" stroke="url(accent)" stroke-width="3" opacity=".65"/>
+<path d="M0 304C220 250 350 335 545 300s310-58 500-18 330 22 455-25" fill="none" stroke="#2493bf" stroke-width="1.5" opacity=".28"/>
+<title id="title">Customer Churn — MLOps model delivery</title>
+<desc id="desc">A customer churn machine learning system with validated data, model evaluation, API serving and Docker delivery.</desc>
+
+<!-- Data and model mark, aligned to the Study Buddy book emblem -->
+<g transform="translate(76 77)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 49C12 34 48 22 88 22s76 12 76 27-36 27-76 27S12 64 12 49Z" fill="#f4faff" stroke="url(accent)" stroke-width="4.5"/>
+  <path d="M12 49v83c0 15 36 27 76 27s76-12 76-27V49" fill="#f4faff" stroke="url(accent)" stroke-width="4.5"/>
+  <path d="M12 77c0 15 36 27 76 27s76-12 76-27M12 105c0 15 36 27 76 27s76-12 76-27" fill="none" stroke="#2493bf" stroke-width="3.5"/>
+  <path d="M88 22V159" stroke="#2493bf" stroke-width="2" opacity=".45"/>
+  <path d="M52 55h23M52 83h23M52 111h23" stroke="#2493bf" stroke-width="4"/>
+  <path d="M102 56h27M102 84h27M102 112h27" stroke="#2493bf" stroke-width="4"/>
+  <path d="M88 4v-9" stroke="#2493bf" stroke-width="4"/><circle cx="88" cy="-9" r="7" fill="#2493bf"/>
+</g>
+
+<!-- Study Buddy typography grid: same coordinates, scale and line rhythm -->
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+  <text x="315" y="132" font-size="66" font-weight="750" fill="#000000">Customer</text>
+  <text x="630" y="132" font-size="66" font-weight="750" fill="url(accent)">Churn</text>
+  <text x="318" y="180" font-size="25" font-weight="500" fill="#000000">Validate  ·  Train  ·  Deploy  ·  Monitor</text>
+  <rect x="318" y="205" width="430" height="2" rx="1" fill="url(accent)" opacity=".85"/>
+  <text x="318" y="244" font-size="20" fill="#000000">Reliable churn prediction, built for production</text>
+  <text x="318" y="274" font-size="15" letter-spacing="2.1" fill="#2493bf">PANDERA  •  FASTAPI  •  DOCKER  •  CI / CD</text>
+</g>
+
+<!-- Model-serving illustration in the same friendly, outlined visual language -->
+<g transform="translate(1055 43)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M96 29V8" stroke="#2493bf" stroke-width="5"/><circle cx="96" cy="2" r="8" fill="#2493bf"/>
+  <rect x="28" y="40" width="138" height="135" rx="30" fill="url(#panel)" stroke="url(accent)" stroke-width="5"/>
+  <rect x="45" y="58" width="104" height="83" rx="18" fill="#ffffff" stroke="#2493bf" stroke-width="2"/>
+  <path d="M58 122l18-19 18 9 19-27 23 12" fill="none" stroke="#2493bf" stroke-width="4"/>
+  <path d="M58 131h78" stroke="#2493bf" stroke-width="2" opacity=".7"/>
+  <circle cx="62" cy="73" r="4" fill="#2493bf"/><circle cx="76" cy="73" r="4" fill="#2493bf"/><circle cx="90" cy="73" r="4" fill="#2493bf"/>
+  <path d="M13 79H0v51h20M180 79h13v51h-20" fill="none" stroke="#2493bf" stroke-width="7"/>
+  <path d="M66 176v17m62-17v17" stroke="#2493bf" stroke-width="8"/>
+  <rect x="48" y="189" width="98" height="13" rx="6.5" fill="#2493bf"/>
+  <path d="M18 226q78-32 156 0v29q-78-32-156 0Z" fill="#f4faff" stroke="#2493bf" stroke-width="3"/>
+  <path d="M96 227v29" stroke="#2493bf" stroke-width="3"/>
+</g>
+
+<!-- Floating status cards, matching Study Buddy -->
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+  <g transform="translate(1285 67)">
+    <rect width="157" height="54" rx="12" fill="#f4faff" stroke="#2493bf" stroke-width="1.5"/>
+    <circle cx="23" cy="27" r="8" fill="#2493bf"/><path d="m19 27 3 3 6-7" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="43" y="34" font-size="16" fill="#000000">Model ready</text>
+  </g>
+  <g transform="translate(1302 139)">
+    <rect width="140" height="54" rx="12" fill="#f4faff" stroke="#2493bf" stroke-width="1.5"/>
+    <path d="M17 17h15v20H17zM20 22h9M20 28h9M20 33h6" fill="none" stroke="#2493bf" stroke-width="2"/>
+    <text x="43" y="34" font-size="16" fill="#000000">API live</text>
+  </g>
+</g>
+<path d="M25 24h1450v272H25z" fill="none" stroke="#2493bf" stroke-opacity=".18" stroke-width="2" rx="25"/>
+</svg>
