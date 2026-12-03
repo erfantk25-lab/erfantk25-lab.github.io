@@ -530,3 +530,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #32
   .cv-header{position:static!important;width:auto!important;margin:0!important;min-height:0!important;padding:0 0 3mm!important;background:#fff!important;box-shadow:none!important;backdrop-filter:none!important}
   .cv-nav{display:none!important}
 }
+
+
+/* Prevent the final letter/dot in the surname from being clipped. */
+.cv-hero h1{
+  display:block;
+  overflow:visible;
+  line-height:1.16;
+  padding-top:.035em;
+  padding-bottom:.10em;
+}
+.cv-hero h1 em{
+  display:inline;
+  overflow:visible;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+@media(max-width:620px){
+  .cv-hero h1{line-height:1.16;padding-top:.04em;padding-bottom:.12em}
+}
