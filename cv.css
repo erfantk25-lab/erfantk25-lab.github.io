@@ -560,3 +560,28 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #32
   overflow:visible!important;
   line-height:1.16;
 }
+
+/* Match work-experience bullet typography to the existing timeline-card text. */
+.cv-timeline-card ul{
+  margin:7px 0 0;
+  padding-left:17px;
+  color:#49677D;
+  font-family:var(--cv-body);
+  font-size:11px;
+  line-height:1.65;
+}
+.cv-timeline-card li{
+  margin:3px 0;
+  padding-left:2px;
+}
+.cv-timeline-card li::marker{color:#2493bf}
+@media print{
+  .cv-timeline-card ul{
+    margin-top:1mm!important;
+    padding-left:3.5mm!important;
+    color:#354960!important;
+    font-size:5.8pt!important;
+    line-height:1.2!important;
+  }
+  .cv-timeline-card li{margin:.2mm 0!important}
+}
