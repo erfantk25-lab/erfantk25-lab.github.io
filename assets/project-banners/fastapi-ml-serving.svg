@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="320" viewBox="0 0 1500 320" role="img" aria-labelledby="title desc">
+<title id="title">FastAPI Docker ML Serving — MLOps inference pipeline</title>
+<desc id="desc">A production-minded machine-learning serving project: validated inputs, a FastAPI inference endpoint, Docker packaging and automated CI/CD.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f4faff"/><stop offset="1" stop-color="#eef8fd"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2493bf"/><stop offset=".52" stop-color="#2493bf"/><stop offset="1" stop-color="#2493bf"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4faff"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#2493bf" stop-opacity=".38"/><stop offset="1" stop-color="#2493bf" stop-opacity="0"/></radialGradient>
+  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="11"/></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#2493bf" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1500" height="320" rx="26" fill="url(#bg)"/>
+<rect width="1500" height="320" rx="26" fill="url(#grid)"/>
+<ellipse cx="1285" cy="155" rx="310" ry="220" fill="url(#glow)"/>
+<ellipse cx="1150" cy="280" rx="330" ry="95" fill="#2493bf" opacity=".13" filter="url(#softGlow)"/>
+<path d="M0 270C190 210 310 320 510 276S840 205 1010 258s310 42 490-38v100H0Z" fill="#f4faff" opacity=".8"/>
+<path d="M0 285C200 225 330 326 520 285S850 225 1020 270s330 28 480-45" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".65"/>
+<path d="M0 304C220 250 350 335 545 300s310-58 500-18 330 22 455-25" fill="none" stroke="#2493bf" stroke-width="1.5" opacity=".28"/>
+
+<!-- Server / container emblem, aligned with the other project banners -->
+<g transform="translate(76 58)" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="92" cy="100" r="91" fill="#f4faff" fill-opacity=".82" stroke="#2493bf" stroke-opacity=".72" stroke-width="2"/>
+  <circle cx="92" cy="100" r="76" fill="none" stroke="#2493bf" stroke-opacity=".28" stroke-dasharray="3 8" stroke-width="2"/>
+  <rect x="39" y="35" width="106" height="130" rx="15" fill="url(#panel)" stroke="#2493bf" stroke-width="4"/>
+  <rect x="52" y="49" width="80" height="29" rx="7" fill="#f4faff" stroke="#2493bf" stroke-width="2"/>
+  <rect x="52" y="85" width="80" height="29" rx="7" fill="#f4faff" stroke="#2493bf" stroke-width="2"/>
+  <rect x="52" y="121" width="80" height="29" rx="7" fill="#f4faff" stroke="#2493bf" stroke-width="2"/>
+  <g fill="#2493bf"><circle cx="64" cy="63" r="4"/><circle cx="64" cy="99" r="4"/><circle cx="64" cy="135" r="4"/></g>
+  <g fill="none" stroke="#2493bf" stroke-width="3"><path d="M77 63h42M77 99h42M77 135h42"/></g>
+  <path d="M92 25V12M92 177v13M28 100H15M159 100h13" stroke="#2493bf" stroke-width="4"/>
+  <circle cx="92" cy="9" r="6" fill="#2493bf"/><circle cx="92" cy="193" r="6" fill="#2493bf"/>
+  <path d="M15 100l-8-7m8 7-8 7M172 100l8-7m-8 7 8 7" fill="none" stroke="#2493bf" stroke-width="3"/>
+</g>
+
+<!-- Typography uses the same left-aligned title rhythm as the series -->
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+  <text x="315" y="130" font-size="54" font-weight="760" letter-spacing="-1.2" fill="#000000">FastAPI Docker</text>
+  <text x="315" y="179" font-size="29" font-weight="700" fill="url(#accent)">ML Serving</text>
+  <rect x="315" y="199" width="500" height="2" rx="1" fill="url(#accent)" opacity=".85"/>
+  <text x="315" y="237" font-size="19" font-weight="500" fill="#000000">Validate  ·  Package  ·  Serve  ·  Monitor</text>
+  <text x="315" y="271" font-size="14" letter-spacing="1.3" fill="#2493bf">FASTAPI  •  DOCKER  •  PANDERA  •  MLFLOW  •  CI / CD</text>
+</g>
+
+<!-- Compact inference flow dashboard, matching the light outlined visual language -->
+<g transform="translate(900 35)">
+  <rect width="545" height="250" rx="22" fill="#ffffff" fill-opacity=".78" stroke="#2493bf" stroke-opacity=".46" stroke-width="1.6"/>
+  <text x="22" y="29" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" letter-spacing="1.8" fill="#000000">INFERENCE PIPELINE  /  CONTAINER DELIVERY</text>
+  <g transform="translate(20 49)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect width="148" height="100" rx="13" fill="url(#panel)" stroke="#2493bf" stroke-width="1.6"/>
+    <rect x="13" y="13" width="32" height="25" rx="6" fill="#2493bf" opacity=".12" stroke="#2493bf" stroke-width="1.4"/>
+    <path d="M21 21h16M21 27h11M21 33h14" stroke="#2493bf" stroke-width="2" stroke-linecap="round"/>
+    <text x="13" y="61" font-size="13" font-weight="700" fill="#000000">POST /predict</text>
+    <text x="13" y="81" font-size="10.5" fill="#176782">Validated input</text>
+
+    <path d="M154 50h25m-8-7 8 7-8 7" fill="none" stroke="#2493bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="188" width="148" height="100" rx="13" fill="url(#panel)" stroke="#2493bf" stroke-width="1.6"/>
+    <g transform="translate(207 15)" fill="none" stroke="#2493bf" stroke-width="2">
+      <path d="M0 7 16 0l16 7v18l-16 8L0 25Z"/><path d="m0 7 16 8 16-8M16 15v18"/>
+    </g>
+    <text x="201" y="61" font-size="13" font-weight="700" fill="#000000">ML model</text>
+    <text x="201" y="81" font-size="10.5" fill="#176782">Loaded artifact</text>
+
+    <path d="M342 50h25m-8-7 8 7-8 7" fill="none" stroke="#2493bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="376" width="128" height="100" rx="13" fill="url(#panel)" stroke="#2493bf" stroke-width="1.6"/>
+    <circle cx="399" cy="27" r="12" fill="#2493bf"/>
+    <path d="m393 27 4 4 8-9" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="391" y="61" font-size="13" font-weight="700" fill="#000000">JSON 200</text>
+    <text x="391" y="81" font-size="10.5" fill="#176782">Prediction ready</text>
+  </g>
+  <path d="M22 170h501" stroke="#2493bf" stroke-opacity=".20"/>
+  <g transform="translate(22 186)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect width="225" height="42" rx="10" fill="#f4faff" stroke="#2493bf" stroke-opacity=".55"/>
+    <circle cx="19" cy="21" r="7" fill="#2493bf"/>
+    <path d="m15 21 3 3 6-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="36" y="26" font-size="13" fill="#000000">Docker image ready</text>
+    <rect x="240" width="261" height="42" rx="10" fill="#f4faff" stroke="#2493bf" stroke-opacity=".55"/>
+    <circle cx="259" cy="21" r="7" fill="#2493bf"/>
+    <path d="m255 21 3 3 6-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="276" y="26" font-size="13" fill="#000000">CI checks passed</text>
+  </g>
+</g>
+<path d="M25 24h1450v272H25z" fill="none" stroke="#2493bf" stroke-opacity=".18" stroke-width="2"/>
+</svg>
