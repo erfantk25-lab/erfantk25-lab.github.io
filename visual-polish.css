@@ -931,3 +931,31 @@ footer p { color: #49677D !important; }
 @media(max-width:700px){
   .github-project-grid .project-evidence{margin:11px 0 13px}
 }
+
+
+/* Portfolio project evidence: real screenshots from individual projects only. */
+.github-project-grid .project-evidence{
+  margin:14px 0 16px;
+  overflow:hidden;
+  border:1px solid rgba(36,147,191,.22);
+  border-radius:12px;
+  background:#F4FAFC;
+  box-shadow:0 10px 24px rgba(25,70,95,.08);
+}
+.github-project-grid .project-evidence img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  object-position:center;
+}
+.github-project-grid .project-evidence figcaption{
+  padding:8px 11px;
+  border-top:1px solid rgba(36,147,191,.12);
+  color:#176782;
+  font:500 10px/1.4 "DM Mono",monospace;
+  letter-spacing:.025em;
+}
+@media(max-width:700px){
+  .github-project-grid .project-evidence{margin:11px 0 13px}
+}
