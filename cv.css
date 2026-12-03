@@ -549,3 +549,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #32
 @media(max-width:620px){
   .cv-hero h1{line-height:1.16;padding-top:.04em;padding-bottom:.12em}
 }
+
+
+/* Keep the italic gradient surname fully inside the visible heading area. */
+.cv-hero h1{overflow:visible!important;padding-right:.12em}
+.cv-hero h1 em{
+  display:inline-block;
+  padding-right:.16em;
+  margin-right:-.16em;
+  overflow:visible!important;
+  line-height:1.16;
+}
