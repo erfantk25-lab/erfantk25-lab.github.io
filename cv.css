@@ -716,23 +716,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .cv-highlights{margin-top:22px}
 .cv-section{padding:40px 0}
 .cv-section-title{margin-bottom:23px;gap:15px}
-.cv-skills-grid,.cv-project-grid{gap:17px}
-.cv-skill,.cv-project,.cv-timeline-card{padding:21px}
-.cv-skill p,.cv-project p,.cv-project ul,.cv-timeline-card p{line-height:1.78}
-.cv-project ul{margin-top:12px;margin-bottom:15px}
-.cv-project li{margin:5px 0}
+.cv-skills-grid{gap:17px}
+.cv-skill,.cv-timeline-card{padding:21px}
+.cv-skill p,.cv-timeline-card p{line-height:1.78}
 .cv-tags{gap:7px}
-.cv-project-link{display:inline-block;margin-top:7px}
 @media(max-width:850px){
  .cv-hero{padding:54px 0 40px}
  .cv-section{padding:34px 0}
- .cv-skills-grid,.cv-project-grid{gap:14px}
+ .cv-skills-grid{gap:14px}
 }
 @media(max-width:620px){
  .cv-hero{padding:43px 0 32px}
  .cv-section{padding:29px 0}
  .cv-contact-grid a{min-height:64px}
- .cv-skill,.cv-project,.cv-timeline-card{padding:17px}
+ .cv-skill,.cv-timeline-card{padding:17px}
 }
 @media print{
  .cv-hero{padding:7mm 0 5mm!important}
