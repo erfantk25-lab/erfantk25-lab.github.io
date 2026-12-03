@@ -585,3 +585,75 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #32
   }
   .cv-timeline-card li{margin:.2mm 0!important}
 }
+
+
+/* Exact brand accent shared with the main portfolio: #2493bf. */
+:root{
+  --cv-cyan:#2493bf;
+  --cv-blue:#2493bf;
+  --cv-violet:#2493bf;
+  --accent:#2493bf;
+  --accent-text:#176782;
+  --blue:#2493bf;
+  --cyan:#2493bf;
+  --violet:#2493bf;
+  --gradient:linear-gradient(112deg,#2493bf 0%,#2493bf 100%);
+}
+a,.cv-nav a:hover,.cv-brand small,
+.cv-kicker,.cv-section-title>span,.cv-project-number,.cv-contact-grid span,
+.cv-highlights strong,.cv-skill h3,.cv-project-link,.cv-pr-details summary,
+.cv-entry-top span,.cv-site-footer a{
+  color:#2493bf !important;
+}
+a:hover,.cv-nav a:hover{color:#1d7fa6 !important}
+.cv-hero h1 em{
+  color:#2493bf !important;
+  background:none !important;
+  background-image:none !important;
+  -webkit-background-clip:border-box !important;
+  background-clip:border-box !important;
+  -webkit-text-fill-color:#2493bf !important;
+}
+.cv-print,.cv-download{
+  border-color:rgba(36,147,191,.30) !important;
+  background:rgba(36,147,191,.08) !important;
+  color:#176782 !important;
+}
+.cv-print:hover,.cv-download:hover{
+  border-color:#2493bf !important;
+  background:rgba(36,147,191,.14) !important;
+}
+.cv-contact-grid a:hover,.cv-project:hover{
+  border-color:rgba(36,147,191,.48) !important;
+}
+.cv-project-impact{
+  border-left-color:#2493bf !important;
+  background:rgba(36,147,191,.07) !important;
+}
+.cv-team-result{
+  border-left-color:#2493bf !important;
+  background:rgba(36,147,191,.07) !important;
+}
+.cv-team-result strong,.cv-project-impact strong{color:#176782 !important}
+.cv-footer-cta{
+  border-color:rgba(36,147,191,.24) !important;
+  background:
+    radial-gradient(ellipse at 90% 20%,rgba(36,147,191,.12),transparent 44%),
+    linear-gradient(120deg,#fff,#EFF8FB) !important;
+}
+.cv-footer-cta>a{
+  background:#2493bf !important;
+  color:#071426 !important;
+  box-shadow:0 9px 22px rgba(36,147,191,.20) !important;
+}
+.cv-footer-cta>a:hover{background:#1d7fa6 !important;color:#fff !important}
+a:focus-visible,button:focus-visible,summary:focus-visible{
+  outline-color:#2493bf !important;
+}
+@media print{
+  .cv-kicker,.cv-section-title>span,.cv-project-number,.cv-contact-grid span,
+  .cv-skill h3,.cv-project-link,.cv-entry-top span,.cv-site-footer a,
+  .cv-hero h1 em,a{color:#2493bf !important}
+  .cv-hero h1 em{-webkit-text-fill-color:#2493bf !important}
+  .cv-footer-cta>a{background:#2493bf !important;color:#071426 !important}
+}
