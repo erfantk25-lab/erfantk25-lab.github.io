@@ -164,3 +164,39 @@ textarea:focus {
   border-color: rgba(36,147,191,.18) !important;
   box-shadow: 0 0 0 28px rgba(36,147,191,.035), 0 0 0 58px rgba(36,147,191,.022) !important;
 }
+
+
+/* Brand consistency pass: keep every key portfolio accent on #2493bf. */
+:root{
+  --accent:#2493bf;
+  --accent-cyan:#2493bf;
+  --blue:#2493bf;
+  --cyan:#2493bf;
+  --violet:#2493bf;
+  --polish-cyan:#2493bf;
+  --polish-blue:#2493bf;
+  --polish-violet:#2493bf;
+  --gradient:linear-gradient(112deg,#2493bf 0%,#2493bf 100%);
+  --polish-gradient:linear-gradient(112deg,#2493bf 0%,#2493bf 100%);
+}
+#top.hero{
+  border-color:rgba(36,147,191,.24)!important;
+  background:
+    radial-gradient(ellipse at 87% 14%,rgba(36,147,191,.16),transparent 38%),
+    radial-gradient(ellipse at 8% 100%,rgba(36,147,191,.09),transparent 42%),
+    linear-gradient(132deg,#FCFEFF 0%,#F5FAFC 54%,#EEF7FA 100%)!important;
+}
+#top.hero::before{
+  background-image:
+    linear-gradient(rgba(36,147,191,.065) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(36,147,191,.065) 1px,transparent 1px)!important;
+}
+#top.hero::after{border-color:rgba(36,147,191,.18)!important}
+#top .eyebrow{border-color:rgba(36,147,191,.24)!important;background:rgba(36,147,191,.07)!important;color:#176782!important}
+#top .hero h1 em{color:#2493bf!important;background:none!important;-webkit-text-fill-color:#2493bf!important}
+#top .hero-actions .button.primary{background:#2493bf!important;border-color:#2493bf!important;color:#071426!important}
+#top .hero-actions .button.primary:hover{background:#1d7fa6!important;border-color:#1d7fa6!important;color:#fff!important}
+#top .flow-card::before{background:#2493bf!important}
+#top .flow-kicker,#top .flow-number{color:#2493bf!important}
+#top .flow-number{border-color:rgba(36,147,191,.28)!important;background:rgba(36,147,191,.08)!important}
+#top .flow-card-bottom span{border-color:rgba(36,147,191,.2)!important;background:rgba(36,147,191,.06)!important}
