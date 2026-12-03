@@ -140,3 +140,27 @@ textarea:focus {
   -webkit-text-fill-color: #2493bf !important;
   text-fill-color: #2493bf !important;
 }
+
+
+/* Hero banner background: soft light tint derived from the exact brand blue. */
+#top.hero {
+  border-color: rgba(36,147,191,.24) !important;
+  background:
+    radial-gradient(ellipse at 86% 16%, rgba(36,147,191,.18), transparent 40%),
+    radial-gradient(ellipse at 8% 100%, rgba(36,147,191,.10), transparent 44%),
+    linear-gradient(132deg, #FFFFFF 0%, #F4FAFC 54%, #EAF6FA 100%) !important;
+  background-image:
+    radial-gradient(ellipse at 86% 16%, rgba(36,147,191,.18), transparent 40%),
+    radial-gradient(ellipse at 8% 100%, rgba(36,147,191,.10), transparent 44%),
+    linear-gradient(132deg, #FFFFFF 0%, #F4FAFC 54%, #EAF6FA 100%) !important;
+  box-shadow: 0 24px 68px rgba(36,104,132,.12), inset 0 1px 0 rgba(255,255,255,.94) !important;
+}
+#top.hero::before {
+  background-image:
+    linear-gradient(rgba(36,147,191,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(36,147,191,.075) 1px, transparent 1px) !important;
+}
+#top.hero::after {
+  border-color: rgba(36,147,191,.18) !important;
+  box-shadow: 0 0 0 28px rgba(36,147,191,.035), 0 0 0 58px rgba(36,147,191,.022) !important;
+}
