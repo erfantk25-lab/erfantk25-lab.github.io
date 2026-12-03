@@ -704,3 +704,38 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
  .cv-section{padding:5mm 0!important}
  .cv-contact-grid{margin-top:4mm!important}
 }
+
+
+/* CV scanability pass: more breathing room, clearer grouping and consistent brand accents. */
+.cv-hero{padding:clamp(64px,7.5vw,92px) 0 48px}
+.cv-hero-meta{margin-bottom:25px;gap:14px}
+.cv-role{margin:15px 0 18px;line-height:1.55}
+.cv-summary{max-width:790px;line-height:1.88}
+.cv-contact-grid{gap:13px;margin-top:27px}
+.cv-contact-grid a{min-height:72px;padding:15px 15px;gap:6px}
+.cv-highlights{margin-top:22px}
+.cv-section{padding:40px 0}
+.cv-section-title{margin-bottom:23px;gap:15px}
+.cv-skills-grid,.cv-project-grid{gap:17px}
+.cv-skill,.cv-project,.cv-timeline-card{padding:21px}
+.cv-skill p,.cv-project p,.cv-project ul,.cv-timeline-card p{line-height:1.78}
+.cv-project ul{margin-top:12px;margin-bottom:15px}
+.cv-project li{margin:5px 0}
+.cv-tags{gap:7px}
+.cv-project-link{display:inline-block;margin-top:7px}
+@media(max-width:850px){
+ .cv-hero{padding:54px 0 40px}
+ .cv-section{padding:34px 0}
+ .cv-skills-grid,.cv-project-grid{gap:14px}
+}
+@media(max-width:620px){
+ .cv-hero{padding:43px 0 32px}
+ .cv-section{padding:29px 0}
+ .cv-contact-grid a{min-height:64px}
+ .cv-skill,.cv-project,.cv-timeline-card{padding:17px}
+}
+@media print{
+ .cv-hero{padding:7mm 0 5mm!important}
+ .cv-section{padding:4.5mm 0!important}
+ .cv-contact-grid a{min-height:0!important}
+}
