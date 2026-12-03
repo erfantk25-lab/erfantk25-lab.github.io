@@ -805,3 +805,101 @@ footer p { color: #49677D !important; }
   }
   #top .flow-card { padding: 18px; }
 }
+
+
+/* Light hero refresh — clearer contrast, softer surfaces and a brighter engineering feel. */
+#top.hero {
+  border: 1px solid #DCE7F4 !important;
+  background:
+    radial-gradient(ellipse at 87% 14%, rgba(108, 166, 232, .20), transparent 38%),
+    radial-gradient(ellipse at 8% 100%, rgba(123, 151, 238, .10), transparent 42%),
+    linear-gradient(132deg, #FCFDFF 0%, #F5F9FF 54%, #EEF5FF 100%) !important;
+  box-shadow: 0 24px 68px rgba(35, 67, 110, .11), inset 0 1px 0 rgba(255,255,255,.92) !important;
+}
+#top.hero::before {
+  background-image:
+    linear-gradient(rgba(66, 116, 179, .065) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(66, 116, 179, .065) 1px, transparent 1px) !important;
+}
+#top.hero::after {
+  border-color: rgba(57, 123, 198, .15) !important;
+  box-shadow: 0 0 0 28px rgba(57,123,198,.035), 0 0 0 58px rgba(57,123,198,.022) !important;
+}
+#top .eyebrow {
+  border-color: #CFE0F3 !important;
+  background: #EDF5FF !important;
+  color: #28699F !important;
+}
+#top .hero h1 { color: #163650 !important; }
+#top .hero h1 em {
+  color: transparent !important;
+  background: linear-gradient(100deg, #237BC0 0%, #477FCE 55%, #7769C9 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+}
+#top .lead { color: #536B81 !important; }
+#top .hero-actions .button {
+  border: 1px solid #D4E1EF !important;
+  background: rgba(255,255,255,.82) !important;
+  color: #254760 !important;
+  box-shadow: 0 5px 16px rgba(35,67,110,.045) !important;
+}
+#top .hero-actions .button:hover {
+  border-color: #9BBCE0 !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 9px 22px rgba(35,67,110,.09) !important;
+}
+#top .hero-actions .button.primary {
+  border-color: transparent !important;
+  background: linear-gradient(105deg, #2677C5, #4A89D9) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 9px 24px rgba(45, 115, 190, .20) !important;
+}
+#top .hero-actions .button.primary:hover {
+  background: linear-gradient(105deg, #1D68B2, #397BCB) !important;
+}
+#top .availability {
+  border-color: #CBE8DA !important;
+  background: #ECF8F1 !important;
+  color: #476E5D !important;
+}
+#top .availability strong { color: #187B55 !important; }
+#top .flow-card {
+  border: 1px solid #D9E5F1 !important;
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(86, 155, 221, .10), transparent 48%),
+    linear-gradient(145deg, #FFFFFF 0%, #F7FAFF 100%) !important;
+  box-shadow: 0 18px 42px rgba(38, 68, 105, .12), inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+#top .flow-card::before {
+  background: linear-gradient(90deg, #4B9DD7, #638FDC, #9380D2) !important;
+}
+#top .flow-kicker { color: #347FAF !important; }
+#top .flow-mark { color: #71869A !important; }
+#top .flow-card-heading strong { color: #183B56 !important; }
+#top .flow-card-heading span { color: #60778C !important; }
+#top .flow-steps li {
+  border-color: #E1EAF3 !important;
+  background: #F7FAFE !important;
+}
+#top .flow-number {
+  border-color: #D3E5F6 !important;
+  background: #EAF4FF !important;
+  color: #317BB7 !important;
+}
+#top .flow-step-copy strong { color: #24465F !important; }
+#top .flow-step-copy small { color: #71869A !important; }
+#top .flow-check { color: #19865F !important; }
+#top .flow-steps li:last-child .flow-check { color: #776FC2 !important; }
+#top .flow-card-bottom span {
+  border-color: #DCE8F4 !important;
+  background: #EFF6FD !important;
+  color: #4B789F !important;
+}
+#top .flow-card-footnote {
+  border-top-color: #E3EBF4 !important;
+  color: #8293A4 !important;
+}
+#top .hero-visual::before {
+  background: linear-gradient(130deg, rgba(75,157,215,.12), rgba(99,143,220,.10), rgba(147,128,210,.08)) !important;
+}
