@@ -657,3 +657,50 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   .cv-hero h1 em{-webkit-text-fill-color:#2493bf !important}
   .cv-footer-cta>a{background:#2493bf !important;color:#071426 !important}
 }
+
+
+/* CV spacing pass — clearer top-down scan without restyling project cards. */
+.cv-shell{width:min(1140px,calc(100% - 52px));padding:26px 0 58px}
+.cv-hero{padding:clamp(62px,7vw,86px) 0 44px}
+.cv-hero-meta{gap:16px;margin-bottom:22px}
+.cv-hero h1{font-size:clamp(48px,6.2vw,70px);line-height:1.04}
+.cv-role{margin:12px 0 15px;font-size:clamp(16px,1.65vw,19px);line-height:1.5}
+.cv-summary{max-width:860px;font-size:15px;line-height:1.78}
+.cv-contact-grid{gap:12px;margin-top:24px}
+.cv-contact-grid a{min-height:66px;padding:13px 14px;gap:5px}
+.cv-section{padding:36px 0}
+.cv-section-title{gap:14px;margin-bottom:20px}
+.cv-section-title h2{font-size:24px;line-height:1.2}
+.cv-body-copy{line-height:1.85}
+.cv-skills-grid{gap:14px}
+.cv-skill{padding:18px 19px}
+.cv-skill img{height:38px;margin-bottom:12px}
+.cv-skill p{font-size:13px;line-height:1.72}
+.cv-skill-note{margin-top:14px;line-height:1.65}
+.cv-bottom-grid{gap:34px}
+.cv-timeline{gap:12px}
+.cv-timeline-card{padding:16px 17px}
+@media(max-width:850px){
+ .cv-shell{width:min(100% - 38px,760px)}
+ .cv-hero{padding:52px 0 38px}
+ .cv-contact-grid{gap:10px}
+ .cv-section{padding:31px 0}
+ .cv-bottom-grid{gap:26px}
+}
+@media(max-width:620px){
+ .cv-shell{width:calc(100% - 30px);padding-bottom:38px}
+ .cv-hero{padding:42px 0 30px}
+ .cv-hero h1{font-size:clamp(42px,11vw,56px)}
+ .cv-hero-meta{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:18px}
+ .cv-summary{font-size:14px;line-height:1.72}
+ .cv-contact-grid{margin-top:19px;gap:9px}
+ .cv-contact-grid a{min-height:60px;padding:11px}
+ .cv-section{padding:27px 0}
+ .cv-section-title{gap:10px;margin-bottom:16px}
+ .cv-section-title h2{font-size:21px}
+}
+@media print{
+ .cv-hero{padding:8mm 0 5mm!important}
+ .cv-section{padding:5mm 0!important}
+ .cv-contact-grid{margin-top:4mm!important}
+}
