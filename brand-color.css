@@ -69,3 +69,60 @@ textarea:focus {
   border-color: rgba(36,147,191,.48) !important;
 }
 #contact .contact-link > svg { color: #2493bf !important; }
+
+
+/* Consistent #2493bf primary accent across the light hero and portfolio UI. */
+:root {
+  --accent: #2493bf;
+  --accent-cyan: #2493bf;
+  --blue: #2493bf;
+  --violet: #2493bf;
+  --accent-text: #176782;
+  --gradient: linear-gradient(112deg, #2493bf 0%, #2493bf 100%);
+  --polish-gradient: linear-gradient(112deg, #2493bf 0%, #2493bf 100%);
+}
+#top .eyebrow,
+#top .flow-kicker,
+#top .flow-number,
+#top .hero h1 em,
+.github-project-grid .project .text-link,
+.github-project-grid .project .text-link:hover,
+.journey-date,
+.skill-grid article > span,
+#contact .contact-link > span,
+#contact .contact-link > b {
+  color: #2493bf !important;
+}
+#top .hero h1 em {
+  color: #2493bf !important;
+  background: none !important;
+  -webkit-text-fill-color: #2493bf !important;
+}
+#top .hero-actions .button.primary {
+  border-color: #2493bf !important;
+  background: #2493bf !important;
+  color: #071426 !important;
+  box-shadow: 0 8px 24px rgba(36,147,191,.18) !important;
+}
+#top .hero-actions .button.primary:hover {
+  border-color: #1d7fa6 !important;
+  background: #1d7fa6 !important;
+  color: #FFFFFF !important;
+}
+#top .flow-card::before,
+#top .flow-number {
+  border-color: rgba(36,147,191,.28) !important;
+}
+#top .flow-card::before {
+  background: #2493bf !important;
+}
+#top .flow-number {
+  background: rgba(36,147,191,.09) !important;
+}
+#top .flow-card-bottom span {
+  border-color: rgba(36,147,191,.20) !important;
+  background: rgba(36,147,191,.06) !important;
+}
+#top .hero-visual::before {
+  background: linear-gradient(130deg, rgba(36,147,191,.14), rgba(36,147,191,.08)) !important;
+}
