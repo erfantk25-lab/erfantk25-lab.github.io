@@ -126,3 +126,17 @@ textarea:focus {
 #top .hero-visual::before {
   background: linear-gradient(130deg, rgba(36,147,191,.14), rgba(36,147,191,.08)) !important;
 }
+
+
+/* Hero headline emphasis: match the exact primary brand color. */
+#top h1 em,
+#top .hero-copy h1 em,
+#top h1[data-i18n-html="heroTitle"] em {
+  color: #2493bf !important;
+  background: none !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #2493bf !important;
+  text-fill-color: #2493bf !important;
+}
