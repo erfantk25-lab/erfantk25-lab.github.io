@@ -177,17 +177,40 @@
   }
 
   if (menuButton && nav) {
-    menuButton.addEventListener("click", () => {
-      const isOpen = nav.classList.toggle("open");
+    const setMenu = (isOpen) => {
+      nav.classList.toggle("open", isOpen);
       menuButton.setAttribute("aria-expanded", String(isOpen));
+    };
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = !nav.classList.contains("open");
+      setMenu(isOpen);
+      if (isOpen) nav.querySelector("a")?.focus({ preventScroll: true });
     });
 
     nav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
-        nav.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
+        if (!nav.classList.contains("open")) return;
+        setMenu(false);
+        const section = document.getElementById(link.hash.slice(1));
+        if (section) {
+          section.setAttribute("tabindex", "-1");
+          section.focus({ preventScroll: true });
+        }
       });
     });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !nav.classList.contains("open")) return;
+      setMenu(false);
+      menuButton.focus();
+    });
+    document.addEventListener("click", (event) => {
+      if (!nav.contains(event.target) && !menuButton.contains(event.target)) setMenu(false);
+    });
+
+    const desktopNav = window.matchMedia("(min-width: 1101px)");
+    desktopNav.addEventListener("change", () => setMenu(false));
   }
 
   if (languageButton) {
