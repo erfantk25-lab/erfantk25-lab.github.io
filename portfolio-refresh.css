@@ -231,3 +231,14 @@ body { background: #F7FAFC !important; }
   #projects .project-featured { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   #projects .project-featured-copy .tag { margin: 0 0 0 4px; white-space: normal; }
 }
+
+/* A compact vector graphic keeps the workflow labels legible on phones. */
+#projects .project-featured .project-banner picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 900px) {
+  #projects .project-featured .project-banner,
+  #projects .project-featured .project-banner img { aspect-ratio: 360 / 196; }
+}

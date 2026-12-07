@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="196" viewBox="0 0 360 196" role="img" aria-labelledby="title description">
+  <title id="title">ML Serving</title>
+  <desc id="description">Validate data, train the model, serve it through an API and package it with Docker.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f9fdff"/>
+      <stop offset="1" stop-color="#e2f2f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="196" fill="url(#wash)"/>
+  <path d="M288 0v196M312 0v196M336 0v196M0 24h360M0 48h360M0 72h360M0 96h360M0 120h360M0 144h360M0 168h360" fill="none" stroke="#2493bf" opacity=".09"/>
+  <rect x="20" y="22" width="34" height="34" rx="8" fill="#2493bf"/>
+  <path d="M29 32h16m-16 7h16m-16 7h10" stroke="#082a3a" stroke-width="2.25" stroke-linecap="round"/>
+  <text x="66" y="50" fill="#102a3e" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">ML Serving</text>
+  <g fill="#fff" stroke="#b7dbe8">
+    <rect x="20.5" y="72.5" width="155" height="44" rx="8"/>
+    <rect x="184.5" y="72.5" width="155" height="44" rx="8"/>
+    <rect x="20.5" y="128.5" width="155" height="44" rx="8"/>
+    <rect x="184.5" y="128.5" width="155" height="44" rx="8"/>
+  </g>
+  <g fill="#125570" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">
+    <text x="32" y="100">01</text>
+    <text x="196" y="100">02</text>
+    <text x="32" y="156">03</text>
+    <text x="196" y="156">04</text>
+  </g>
+  <g fill="#102a3e" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">
+    <text x="60" y="101">Data checks</text>
+    <text x="224" y="101">Training</text>
+    <text x="60" y="157">FastAPI</text>
+    <text x="224" y="157">Docker</text>
+  </g>
+</svg>
