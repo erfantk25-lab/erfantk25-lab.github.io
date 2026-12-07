@@ -1,0 +1,200 @@
+/* A4 handout for the Swedish CV only. The screen design is unchanged. */
+@page {
+  size: A4 portrait;
+  margin: 12mm 15mm 11mm;
+  @bottom-left { content: "erfantk25-lab.github.io/cv/"; color: #42586A; font: 8pt Arial, sans-serif; }
+  @bottom-right { content: counter(page) " / " counter(pages); color: #42586A; font: 8pt Arial, sans-serif; }
+}
+
+html {
+  background: #fff !important;
+  color-scheme: light;
+}
+body.cv-portfolio {
+  margin: 0;
+  background: #fff !important;
+  color: #172C3C !important;
+  font: 10.5pt/1.44 Arial, Helvetica, sans-serif !important;
+}
+.cv-portfolio * {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+.cv-portfolio a { color: #125570 !important; }
+.cv-portfolio .cv-shell {
+  width: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.cv-portfolio :is(.cv-header,.cv-section-title > span,.cv-section-title > p,
+  .cv-project-banner,.cv-project-number,.cv-skill img,.cv-pr-details,.cv-external-icon,.cv-print-hide,.cv-footer-cta) {
+  display: none !important;
+}
+
+.cv-portfolio main { display: flex; flex-direction: column; }
+.cv-portfolio .cv-hero {
+  padding: 3.2mm 0 3mm !important;
+  background: #fff !important;
+  border-top: 2pt solid #2493BF;
+  border-bottom: .6pt solid #CFDDE4 !important;
+}
+.cv-portfolio .cv-hero-meta { margin: 0 0 2mm !important; }
+.cv-portfolio :is(.cv-kicker,.cv-status) {
+  font: 700 8pt/1.25 Arial, Helvetica, sans-serif !important;
+  letter-spacing: .06em;
+  color: #125570 !important;
+  background: transparent !important;
+}
+.cv-portfolio .cv-status { padding: .8mm 1.8mm !important; border: .6pt solid #BED6E1 !important; }
+.cv-portfolio .cv-status i { background: #2493BF !important; }
+.cv-portfolio .cv-hero h1 {
+  margin: 0 !important; padding: 0 !important;
+  font: 700 34pt/1.1 Arial, Helvetica, sans-serif !important;
+  color: #102A3E !important;
+  letter-spacing: -.045em;
+}
+.cv-portfolio .cv-hero h1 em {
+  color: #125570 !important; -webkit-text-fill-color: #125570 !important;
+  font-style: normal;
+}
+.cv-portfolio .cv-role { font: 700 11pt/1.4 Arial, Helvetica, sans-serif !important; margin: 1.8mm 0 2mm !important; }
+.cv-portfolio :is(.cv-summary,.cv-body-copy) {
+  max-width: none !important;
+  color: #263D4D !important;
+  font-size: 10.5pt !important;
+  line-height: 1.38 !important;
+  margin: 0;
+}
+.cv-portfolio .cv-contact-grid {
+  grid-template-columns: minmax(0,1.8fr) minmax(0,.82fr) minmax(0,1.2fr) minmax(0,.9fr) !important;
+  gap: 2mm !important;
+  margin: 2.7mm 0 0 !important;
+}
+.cv-portfolio .cv-contact-grid a {
+  padding: 1.5mm 1mm !important;
+  gap: .9mm;
+  border: 0 !important;
+  border-bottom: .6pt solid #CBDDE6 !important;
+  border-radius: 0;
+  background: #fff !important;
+}
+.cv-portfolio .cv-contact-grid span { color: #125570 !important; font: 700 7.5pt/1.2 Arial,sans-serif !important; }
+.cv-portfolio .cv-contact-grid strong {
+  font: 400 8.5pt/1.3 Arial, Helvetica, sans-serif !important;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.cv-portfolio .cv-highlights {
+  margin: 2.7mm 0 0 !important;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  border-color: #CBDDE6 !important;
+  border-radius: 2mm;
+  background: #fff !important;
+}
+.cv-portfolio .cv-highlights > div {
+  padding: 1.8mm 3mm !important;
+  border-color: #CBDDE6 !important;
+}
+.cv-portfolio .cv-highlights strong {
+  color: #125570 !important;
+  font: 700 17pt/1.1 Arial,sans-serif !important;
+}
+.cv-portfolio .cv-highlights span { font-size: 8.5pt !important; line-height: 1.3 !important; }
+.cv-portfolio .cv-highlights > p {
+  padding: 1.4mm 3mm !important;
+  color: #42586A !important;
+  font-size: 8pt !important;
+  line-height: 1.3 !important;
+}
+
+.cv-portfolio .cv-section { padding: 3.4mm 0 !important; border-bottom-color: #D5E1E7 !important; }
+.cv-portfolio .cv-section-title { margin: 0 0 2mm !important; break-after: avoid-page; }
+.cv-portfolio .cv-section-title h2 {
+  margin: 0; color: #102A3E !important;
+  font: 700 16pt/1.15 Arial, Helvetica, sans-serif !important;
+  letter-spacing: -.02em;
+}
+.cv-portfolio .cv-skills-grid { gap: 2mm 3mm !important; }
+.cv-portfolio .cv-skill {
+  padding: 1.5mm 2mm !important;
+  background: #fff !important;
+  border: 0 !important;
+  border-top: .6pt solid #CBDDE6 !important;
+  border-radius: 0;
+  break-inside: avoid;
+}
+.cv-portfolio :is(.cv-skill h3,.cv-entry-top h3) {
+  color: #125570 !important;
+  font: 700 10.5pt/1.25 Arial,Helvetica,sans-serif !important;
+}
+.cv-portfolio .cv-skill p { font: 400 9.5pt/1.35 Arial,Helvetica,sans-serif !important; }
+.cv-portfolio .cv-skill-note { font-size: 8.5pt !important; color: #42586A !important; }
+
+.cv-portfolio .cv-bottom-grid {
+  order: 0;
+  grid-template-columns: .87fr 1.27fr !important;
+  gap: 6mm !important;
+  break-inside: avoid;
+}
+.cv-portfolio .cv-bottom-grid .cv-section { padding: 3.4mm 0 0 !important; border-bottom: 0 !important; }
+.cv-portfolio .cv-timeline { gap: 1.3mm !important; }
+.cv-portfolio .cv-timeline-card {
+  padding: 1.6mm 0 !important;
+  border: 0 !important;
+  border-top: .6pt solid #CBDDE6 !important;
+  border-radius: 0;
+  background: #fff !important;
+}
+.cv-portfolio .cv-entry-top { align-items: flex-start; }
+.cv-portfolio .cv-entry-top span { font-size: 8.5pt !important; color: #125570 !important; }
+.cv-portfolio .cv-timeline-card :is(p,ul) {
+  font-size: 9.5pt !important; line-height: 1.3 !important; color: #263D4D !important;
+}
+.cv-portfolio .cv-timeline-card li { margin: .55mm 0 !important; }
+
+.cv-portfolio #projects {
+  order: 1;
+  break-before: page !important;
+  page-break-before: always !important;
+  padding: 4mm 0 0 !important;
+  border-top: 2pt solid #2493BF;
+  border-bottom: none !important;
+}
+.cv-portfolio #projects::before {
+  content: "ERFAN TAHMASEBI  /  MLOPS ENGINEERING";
+  display: block;
+  margin-bottom: 3mm;
+  color: #125570;
+  font: 700 8pt/1.3 Arial,Helvetica,sans-serif;
+  letter-spacing: .075em;
+}
+.cv-portfolio .cv-project-grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 4mm !important; align-items: start; }
+.cv-portfolio .cv-project {
+  padding: 3.2mm !important;
+  border: .6pt solid #CBDDE6 !important;
+  border-radius: 2mm;
+  background: #fff !important;
+  break-inside: avoid !important;
+}
+.cv-portfolio .cv-project-featured { border-top: 2pt solid #2493BF !important; }
+.cv-portfolio .cv-project-type { font: 700 7.5pt/1.15 Arial,Helvetica,sans-serif !important; color: #125570 !important; letter-spacing: .035em; }
+.cv-portfolio .cv-project h3 { font: 700 12pt/1.18 Arial,Helvetica,sans-serif !important; margin: 1.2mm 0 1.5mm !important; }
+.cv-portfolio .cv-project :is(p,ul) {
+  font: 400 9.5pt/1.38 Arial,Helvetica,sans-serif !important;
+  color: #263D4D !important;
+  margin: 0 0 2mm !important;
+}
+.cv-portfolio .cv-project li { margin-block: .6mm !important; }
+.cv-portfolio .cv-project .cv-project-impact, .cv-portfolio .cv-project .cv-team-result {
+  background: #fff !important;
+  border-left: 1.2pt solid #2493BF !important;
+  padding: 1mm 0 1mm 2mm !important;
+}
+.cv-portfolio .cv-tags { gap: 1mm !important; }
+.cv-portfolio .cv-tags span {
+  font: 400 7.5pt/1.25 Arial,Helvetica,sans-serif !important;
+  background: #fff !important;
+  border-color: #CBDDE6 !important;
+}
+.cv-portfolio .cv-project-link { font: 700 8pt/1.25 Arial,Helvetica,sans-serif !important; margin-top: 1.6mm !important; text-decoration: underline; }
+.cv-portfolio .cv-site-footer { display: none !important; }
