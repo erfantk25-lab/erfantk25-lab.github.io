@@ -175,3 +175,59 @@ body { background: #F7FAFC !important; }
   margin-top: 12px;
 }
 .github-project-grid .project-links .text-link { margin: 0; }
+
+/* The hero already has an edge; the next section needs less space above it. */
+#about.intro-grid {
+  border-top: 0;
+  padding-top: clamp(32px, 4vw, 54px);
+}
+
+/* Give the MLOps case study a full row, then keep the other projects equal. */
+#projects .project-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  align-items: center;
+  gap: clamp(18px, 3.5vw, 44px);
+  padding: clamp(20px, 3.2vw, 42px);
+  border-color: #9ECFDF !important;
+  background: linear-gradient(130deg, #EAF6FA, #FFF 74%) !important;
+  box-shadow: inset 0 3px 0 var(--brand-primary), 0 14px 34px rgb(22 66 91 / 8%);
+}
+#projects .project-featured:hover { transform: none; }
+#projects .project-featured .project-banner {
+  margin: 0;
+  border-color: #BCDCE8;
+  box-shadow: 0 9px 22px rgb(22 66 91 / 9%);
+}
+#projects .project-featured-copy { min-width: 0; }
+#projects .project-featured-copy .project-index {
+  margin-bottom: 12px;
+  background: var(--brand-primary) !important;
+  color: #071426 !important;
+  border-color: var(--brand-primary) !important;
+}
+#projects .project-featured-copy .tag { margin: 0 0 0 6px; }
+#projects .project-featured-copy h3 {
+  font-size: clamp(25px, 3vw, 37px);
+  line-height: 1.13;
+  letter-spacing: -.035em;
+  margin: 3px 0 12px;
+}
+#projects .project-featured-copy > p:not(.tag, .project-tech) {
+  margin: 0;
+  color: #35556B !important;
+  font-size: 15px;
+  line-height: 1.65;
+}
+#projects .project-featured-copy .project-tech { padding-top: 13px; }
+#projects .project-featured-copy .project-links { margin-top: 15px; }
+#projects .project-featured-copy .text-link { font-size: 12px; }
+
+@media (min-width: 1040px) {
+  #projects .github-project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  #projects .project-featured { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  #projects .project-featured-copy .tag { margin: 0 0 0 4px; white-space: normal; }
+}
