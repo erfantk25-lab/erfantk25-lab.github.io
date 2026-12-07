@@ -13,9 +13,9 @@
 <rect width="1500" height="320" rx="26" fill="url(#grid)"/>
 <ellipse cx="1285" cy="155" rx="310" ry="220" fill="url(#glow)"/>
 <ellipse cx="1150" cy="280" rx="330" ry="95" fill="#2493bf" opacity=".13" filter="url(#softGlow)"/>
-<path d="M0 270C190 210 310 320 510 276S840 205 1010 258s310 42 490-38v100H0Z" fill="#f4faff" opacity=".8"/>
-<path d="M0 285C200 225 330 326 520 285S850 225 1020 270s330 28 480-45" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".65"/>
-<path d="M0 304C220 250 350 335 545 300s310-58 500-18 330 22 455-25" fill="none" stroke="#2493bf" stroke-width="1.5" opacity=".28"/>
+<path d="M0 278C190 250 310 310 510 289S840 280 1010 284 1320 296 1500 238v82H0Z" fill="#f4faff" opacity=".8"/>
+<path d="M0 288C200 261 330 321 520 299S850 289 1020 294 1350 301 1500 251" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".65"/>
+<path d="M0 304C220 281 350 333 545 311S855 305 1045 307 1375 314 1500 270" fill="none" stroke="#2493bf" stroke-width="1.5" opacity=".28"/>
 
 <!-- Server / container emblem, aligned with the other project banners -->
 <g transform="translate(76 58)" stroke-linecap="round" stroke-linejoin="round">
