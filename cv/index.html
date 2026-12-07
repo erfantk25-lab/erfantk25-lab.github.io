@@ -17,39 +17,49 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../cv.css?v=8">
+  <link rel="stylesheet" href="./portfolio-cv.css?v=1">
+  <script src="./portfolio-cv.js?v=1" defer></script>
   <title>CV – Erfan Tahmasebi</title>
 </head>
-<body>
+<body class="cv-portfolio">
+  <a class="cv-skip" href="#cv-main">Hoppa till CV:t</a>
   <div class="cv-shell">
     <header class="cv-header">
       <a class="cv-brand" href="../" aria-label="Tillbaka till portfolion">
         <img src="../assets/brand/et-monogram-v2.svg?v=4" alt="">
         <span>ERFAN TAHMASEBI <small>/ CV</small></span>
       </a>
-      <nav class="cv-nav" aria-label="CV-navigation"><a href="../">Portfolio</a><a href="./en/">English CV</a><a href="ai-ml/">AI / ML</a><a href="mlops-devops/">MLOps / DevOps</a><a href="data-analytics/">Data / Analytics</a><a href="#projects">Projekt</a><button class="cv-print" type="button" onclick="window.print()">Skriv ut / Spara PDF</button></nav>
+      <div class="cv-mobile-actions">
+        <button class="cv-print cv-print-compact" type="button" aria-label="Skriv ut eller spara som PDF" onclick="window.print()">PDF</button>
+        <button class="cv-menu" type="button" aria-expanded="false" aria-controls="cv-nav">Meny</button>
+      </div>
+      <nav class="cv-nav" id="cv-nav" aria-label="CV-navigation"><a href="../">Portfolio</a><a href="./en/">English CV</a><a href="ai-ml/">AI / ML</a><a href="mlops-devops/">MLOps / DevOps</a><a href="data-analytics/">Data / Analytics</a><a href="#projects">Projekt</a><button class="cv-print" type="button" onclick="window.print()">Skriv ut / Spara PDF</button></nav>
     </header>
 
-    <main>
+    <main id="cv-main">
       <section class="cv-hero" aria-labelledby="cv-name">
-        <div class="cv-hero-meta">
-          <span class="cv-kicker">MLOPS ENGINEERING · STOCKHOLM</span>
-          <span class="cv-status"><i></i> Öppen för LIA 1 · 8 feb – 21 maj 2027</span>
+        <div class="cv-identity">
+          <div class="cv-hero-meta">
+            <span class="cv-kicker">MLOPS ENGINEERING · STOCKHOLM</span>
+            <span class="cv-status"><i></i> Öppen för LIA 1 · 8 feb – 21 maj 2027</span>
+          </div>
+          <h1 id="cv-name">Erfan <em>Tahmasebi</em></h1>
+          <p class="cv-role">MLOps Engineering-student · Python · Machine Learning · CI/CD</p>
+          <p class="cv-summary">Jag studerar MLOps Engineering på Nackademin och bygger projekt inom maskininlärning, automatisering och infrastruktur. Jag har praktisk, projektbaserad erfarenhet av ML-serving, datavalidering, Docker, CI/CD och API-integrationer – med fokus på reproducerbara arbetsflöden och tydlig teknisk dokumentation.</p>
         </div>
-        <h1 id="cv-name">Erfan <em>Tahmasebi</em></h1>
-        <p class="cv-role">MLOps Engineering-student · Python · Machine Learning · CI/CD</p>
-        <p class="cv-summary">Jag studerar MLOps Engineering på Nackademin och bygger projekt inom maskininlärning, automatisering och infrastruktur. Jag har praktisk, projektbaserad erfarenhet av ML-serving, datavalidering, Docker, CI/CD och API-integrationer – med fokus på reproducerbara arbetsflöden och tydlig teknisk dokumentation.</p>
         <div class="cv-contact-grid">
-          <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><span>E-POST</span><strong>erfan.tahmasbikondroodi@yh.nackademin.se</strong></a>
+          <a href="mailto:erfan.tahmasbikondroodi@yh.nackademin.se"><span>E-POST</span><strong>erfan.tahmasbikondroodi@<wbr>yh.nackademin.se</strong></a>
           <a href="tel:+46707694973"><span>TELEFON</span><strong>+46 70 769 49 73</strong></a>
-          <a href="https://github.com/erfantk25-lab" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>github.com/erfantk25-lab ↗</strong></a>
-          <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Erfan Tahmasebi ↗</strong></a>
+          <a href="https://github.com/erfantk25-lab" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>github.com/erfantk25-lab <svg class="cv-external-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></strong></a>
+          <a href="https://www.linkedin.com/in/erfan-tahmasbikondroodi/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Erfan Tahmasebi <svg class="cv-external-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></strong></a>
         </div>
-        <div class="cv-highlights" aria-label="Tekniska bidrag">
+        <aside class="cv-highlights" aria-labelledby="cv-highlights-heading">
+          <h2 id="cv-highlights-heading">Tekniska bidrag</h2>
           <div><strong>5</strong><span>godkända och mergade PR:er</span></div>
           <div><strong>~39%</strong><span>mindre Docker-image i teamet*</span></div>
           <div><strong>~30%</strong><span>snabbare uppmätt team-build*</span></div>
           <p>* Teamresultat, inte enbart mitt individuella bidrag.</p>
-        </div>
+        </aside>
       </section>
 
       <section class="cv-section" id="profile">
@@ -89,13 +99,69 @@
       </section>
 
       <section class="cv-section" id="projects">
-        <div class="cv-section-title"><span>03</span><h2>Utvalda projekt</h2><p>Samma projekturval och ordning som på GitHub-profilen</p></div>
+        <div class="cv-section-title"><span>03</span><h2>Utvalda projekt</h2><p>Samma projekturval och ordning som i portfolion</p></div>
         <div class="cv-project-grid">
-          <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/65ce51e532e50e71e267af0113df52c80de745ff/study-buddy-banner.svg" target="_blank" rel="noopener noreferrer">
-              <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/65ce51e532e50e71e267af0113df52c80de745ff/study-buddy-banner.svg" alt="Study Buddy RAG projektbanner" loading="lazy">
+          <article class="cv-project cv-project-featured">
+            <a class="cv-project-banner" href="../assets/project-banners/fastapi-ml-serving.svg" target="_blank" rel="noopener noreferrer">
+              <picture>
+                <source media="screen and (max-width: 760px)" srcset="../assets/project-banners/fastapi-ml-serving-mobile.svg" width="360" height="196">
+                <img src="../assets/project-banners/fastapi-ml-serving.svg" width="1500" height="320" alt="FastAPI Docker ML Serving projektbanner" loading="lazy">
+              </picture>
             </a>
-            <div class="cv-project-top"><span class="cv-project-number">01 / 04</span><span class="cv-project-type">GRUPPROJEKT · TEAM OM FYRA</span></div>
+            <div class="cv-project-top"><span class="cv-project-number">01 / 04</span><span class="cv-project-type">CUSTOMER CHURN · MLOPS</span></div>
+            <h3>FastAPI Docker ML Serving</h3>
+            <div class="cv-feature-columns">
+              <div>
+                <p>En MLOps-pipeline för kundbortfallsprognoser med datakvalitetskontroller, modellträning och utvärdering, artefaktintegritet, inference-API och Docker-leverans.</p>
+                <ul>
+                  <li>Pandera-validering, statistiska datadriftkontroller och automatiserade tester.</li>
+                  <li>FastAPI för modellservering, Docker-byggen och GitHub Actions för CI/CD.</li>
+                  <li>Bidrag i teamets CI/CD-pipeline inom Ruff, modell-lineage, Docker, smoke tests och statistiska datadriftkontroller.</li>
+                </ul>
+                <div class="cv-tags"><span>Python</span><span>FastAPI</span><span>Pandera</span><span>MLflow</span><span>Docker</span><span>GH Actions</span></div>
+                <div class="cv-project-links">
+                  <a class="cv-project-link" href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving" target="_blank" rel="noopener noreferrer">Projekt-repository ↗</a>
+                  <a class="cv-project-link" href="https://github.com/LeoLindqvist123/ci-cd-pipeline" target="_blank" rel="noopener noreferrer">Teamets CI/CD-repository ↗</a>
+                </div>
+              </div>
+              <div>
+                <p class="cv-project-impact"><strong>Mitt bidrag:</strong> fem godkända och mergade pull requests i teamets CI/CD-repository.</p>
+                <p class="cv-team-result"><strong>Teamresultat:</strong> cirka 39 % mindre Docker-image och cirka 30 % snabbare uppmätt byggtid. Resultaten gäller teamets arbete, inte enbart mitt bidrag.</p>
+                <details class="cv-pr-details">
+                  <summary>Visa fem individuella pull requests</summary>
+                  <ul>
+                    <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/1" target="_blank" rel="noopener noreferrer">PR #1 – Ruff och kodkvalitet i CI</a></li>
+                    <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/20" target="_blank" rel="noopener noreferrer">PR #20 – Modellversionering och lineage</a></li>
+                    <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/36" target="_blank" rel="noopener noreferrer">PR #36 – Docker, smoke tests och GHCR</a></li>
+                    <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38" target="_blank" rel="noopener noreferrer">PR #38 – Multi-stage builds och layer caching</a></li>
+                    <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/39" target="_blank" rel="noopener noreferrer">PR #39 – Statistiska datadriftkontroller</a></li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+
+          <article class="cv-project">
+            <a class="cv-project-banner" href="../assets/project-banners/taxi-prediction-banner-v3.svg" target="_blank" rel="noopener noreferrer">
+              <img src="../assets/project-banners/taxi-prediction-banner-v3.svg" alt="Taxi Prediction projektbanner" loading="lazy">
+            </a>
+            <div class="cv-project-top"><span class="cv-project-number">02 / 04</span><span class="cv-project-type">INDIVIDUELLT PROJEKT</span></div>
+            <h3>Taxi Prediction – Fullstack ML</h3>
+            <p>En individuellt utvecklad fullstack-applikation som kopplar samman en regressionsmodell, ett prediktions-API och en interaktiv geografisk vy för att uppskatta taxipriser.</p>
+            <ul>
+              <li>FastAPI-backend och Streamlit-gränssnitt för prisprognoser och reseuppgifter.</li>
+              <li>OpenRouteService för ruttdata och Folium för kartvisualisering.</li>
+              <li>Scikit-learn-modell och tester för API-flödet.</li>
+            </ul>
+            <div class="cv-tags"><span>Python</span><span>scikit-learn</span><span>FastAPI</span><span>Streamlit</span><span>Folium</span></div>
+            <a class="cv-project-link" href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN" target="_blank" rel="noopener noreferrer">Öppna projektets repository ↗</a>
+          </article>
+
+          <article class="cv-project">
+            <a class="cv-project-banner" href="../assets/project-banners/study-buddy-banner.svg" target="_blank" rel="noopener noreferrer">
+              <img src="../assets/project-banners/study-buddy-banner.svg" alt="Study Buddy RAG projektbanner" loading="lazy">
+            </a>
+            <div class="cv-project-top"><span class="cv-project-number">03 / 04</span><span class="cv-project-type">GRUPPROJEKT · TEAM OM FYRA</span></div>
             <h3>Study Buddy RAG – Fullstack LLMOps Project</h3>
             <p>Ett samarbetsbaserat RAG-system som omvandlar föreläsningstranskriptioner till en studieassistent med kursfrågor, quiz, flashcards och PDF-export.</p>
             <ul>
@@ -110,55 +176,8 @@
           </article>
 
           <article class="cv-project">
-            <a class="cv-project-banner" href="../assets/project-banners/fastapi-ml-serving.svg" target="_blank" rel="noopener noreferrer">
-              <img src="../assets/project-banners/fastapi-ml-serving.svg" alt="FastAPI Docker ML Serving projektbanner" loading="lazy">
-            </a>
-            <div class="cv-project-top"><span class="cv-project-number">02 / 04</span><span class="cv-project-type">CUSTOMER CHURN · MLOPS</span></div>
-            <h3>FastAPI Docker ML Serving</h3>
-            <p>En MLOps-pipeline för kundbortfallsprognoser med datakvalitetskontroller, modellträning och utvärdering, artefaktintegritet, inference-API och Docker-leverans.</p>
-            <ul>
-              <li>Pandera-validering, statistiska datadriftkontroller och automatiserade tester.</li>
-              <li>FastAPI för modellservering, Docker-byggen och GitHub Actions för CI/CD.</li>
-              <li>Bidrag i teamets CI/CD-pipeline inom Ruff, modell-lineage, Docker, smoke tests och statistiska datadriftkontroller.</li>
-            </ul>
-            <p class="cv-project-impact"><strong>Mitt bidrag:</strong> fem godkända och mergade pull requests i teamets CI/CD-repository.</p>
-            <p class="cv-team-result"><strong>Teamresultat:</strong> cirka 39 % mindre Docker-image och cirka 30 % snabbare uppmätt byggtid. Resultaten gäller teamets arbete, inte enbart mitt bidrag.</p>
-            <div class="cv-tags"><span>Python</span><span>FastAPI</span><span>Pandera</span><span>MLflow</span><span>Docker</span><span>GH Actions</span></div>
-            <div class="cv-project-links">
-              <a class="cv-project-link" href="https://github.com/erfantk25-lab/fastapi-docker-ml-serving" target="_blank" rel="noopener noreferrer">Projekt-repository ↗</a>
-              <a class="cv-project-link" href="https://github.com/LeoLindqvist123/ci-cd-pipeline" target="_blank" rel="noopener noreferrer">Teamets CI/CD-repository ↗</a>
-            </div>
-            <details class="cv-pr-details">
-              <summary>Visa fem individuella pull requests</summary>
-              <ul>
-                <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/1" target="_blank" rel="noopener noreferrer">PR #1 – Ruff och kodkvalitet i CI</a></li>
-                <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/20" target="_blank" rel="noopener noreferrer">PR #20 – Modellversionering och lineage</a></li>
-                <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/36" target="_blank" rel="noopener noreferrer">PR #36 – Docker, smoke tests och GHCR</a></li>
-                <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38" target="_blank" rel="noopener noreferrer">PR #38 – Multi-stage builds och layer caching</a></li>
-                <li><a href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/39" target="_blank" rel="noopener noreferrer">PR #39 – Statistiska datadriftkontroller</a></li>
-              </ul>
-            </details>
-          </article>
-
-          <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/65ce51e532e50e71e267af0113df52c80de745ff/taxi-prediction-banner-v3.svg" target="_blank" rel="noopener noreferrer">
-              <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/65ce51e532e50e71e267af0113df52c80de745ff/taxi-prediction-banner-v3.svg" alt="Taxi Prediction projektbanner" loading="lazy">
-            </a>
-            <div class="cv-project-top"><span class="cv-project-number">03 / 04</span><span class="cv-project-type">INDIVIDUELLT PROJEKT</span></div>
-            <h3>Taxi Prediction – Fullstack ML</h3>
-            <p>En individuellt utvecklad fullstack-applikation som kopplar samman en regressionsmodell, ett prediktions-API och en interaktiv geografisk vy för att uppskatta taxipriser.</p>
-            <ul>
-              <li>FastAPI-backend och Streamlit-gränssnitt för prisprognoser och reseuppgifter.</li>
-              <li>OpenRouteService för ruttdata och Folium för kartvisualisering.</li>
-              <li>Scikit-learn-modell och tester för API-flödet.</li>
-            </ul>
-            <div class="cv-tags"><span>Python</span><span>scikit-learn</span><span>FastAPI</span><span>Streamlit</span><span>Folium</span></div>
-            <a class="cv-project-link" href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN" target="_blank" rel="noopener noreferrer">Öppna projektets repository ↗</a>
-          </article>
-
-          <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/65ce51e532e50e71e267af0113df52c80de745ff/edge-computing-banner.svg" target="_blank" rel="noopener noreferrer">
-              <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/65ce51e532e50e71e267af0113df52c80de745ff/edge-computing-banner.svg" alt="Edge Computing projektbanner" loading="lazy">
+            <a class="cv-project-banner" href="../assets/project-banners/edge-computing-banner.svg" target="_blank" rel="noopener noreferrer">
+              <img src="../assets/project-banners/edge-computing-banner.svg" alt="Edge Computing projektbanner" loading="lazy">
             </a>
             <div class="cv-project-top"><span class="cv-project-number">04 / 04</span><span class="cv-project-type">GRUPPROJEKT · EDGE / IOT</span></div>
             <h3>Edge Computing Project – Smart Grow</h3>
