@@ -14,7 +14,7 @@ I build and document practical ML systems with Python, FastAPI, automated testin
 
 1. **[Taxi prediction — individual full-stack ML](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN)** — an individually built application using FastAPI, Streamlit, scikit-learn, OpenRouteService and Folium.
 2. **[ML serving, Docker & Kubernetes](https://github.com/erfantk25-lab/fastapi-docker-ml-serving)** — a documented MLOps case study using FastAPI, Docker, MLflow, Pandera, pytest, GitHub Actions and GHCR. The customer-churn exercise was collaborative; my Kubernetes deployment mini-project was completed individually.
-3. **[Team MLOps & CI/CD project](https://github.com/LeoLindqvist123/ci-cd-pipeline)** — five merged PRs authored by me. See [my contribution summary](projects/ci-cd-pipeline-contributions.md). Shared repository; I do not modify the team repository.
+3. **[Team MLOps & CI/CD project](https://github.com/LeoLindqvist123/ci-cd-pipeline)** — five merged PRs authored by me. See [my contribution summary](https://github.com/erfantk25-lab/fastapi-docker-ml-serving#my-contribution-at-a-glance). Shared repository; I do not modify the team repository.
 4. **[Smart Grow edge environmental monitoring](https://github.com/erfantk25-lab/Edge-computing-project-)** — team project using Raspberry Pi Pico W, MicroPython, MQTT, TimescaleDB, Docker Compose, and Grafana.
 5. **[MCP demo](https://github.com/erfantk25-lab/nackademin-mcp-demo)** — course demo exploring Model Context Protocol integration.
 6. **[LangChain demo](https://github.com/erfantk25-lab/nackademin-langchain-demo)** — course project exploring LangChain application patterns.
