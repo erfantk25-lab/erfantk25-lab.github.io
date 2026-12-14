@@ -2,9 +2,9 @@
 
 @media screen {
   .cv-portfolio {
-    --brand-primary: #2493BF;
+    --brand-primary: #395A86;
     --brand-ink: #125570;
-    --brand-tint: #EAF6FA;
+    --brand-tint: #EDF2F8;
     --brand-line: #CADFE9;
     --slate: #35556B;
     --navy: #102A3E;
@@ -63,7 +63,7 @@
     font: 600 13px/1.35 var(--heading);
     cursor: pointer;
   }
-  .cv-portfolio .cv-print:hover, .cv-portfolio .cv-menu:hover { background: #DDF0F7; }
+  .cv-portfolio .cv-print:hover, .cv-portfolio .cv-menu:hover { background: #DFE8F4; }
 
   .cv-portfolio .cv-hero {
     position: relative;
@@ -75,7 +75,7 @@
     padding: clamp(24px, 4.5vw, 60px);
     border: 1px solid var(--brand-line);
     border-radius: 22px;
-    background: radial-gradient(ellipse at 86% 16%, #2493BF21, transparent 53%),
+    background: radial-gradient(ellipse at 86% 16%, #395A8621, transparent 53%),
                 linear-gradient(135deg, #fff, #F0F9FC);
     box-shadow: 0 16px 46px rgb(25 73 103 / 8%);
   }
@@ -202,8 +202,8 @@
   .cv-portfolio .cv-project-featured {
     grid-column: 1 / -1;
     padding: clamp(16px, 3vw, 34px);
-    border-color: #9ECFDF;
-    background: linear-gradient(125deg,#EAF6FA,#fff 71%);
+    border-color: #A5B9D2;
+    background: linear-gradient(125deg,#EDF2F8,#fff 71%);
     box-shadow: inset 0 3px 0 var(--brand-primary), 0 14px 34px rgb(22 66 91 / 8%);
   }
   .cv-portfolio .cv-project-featured:hover { transform: none; }
@@ -215,11 +215,11 @@
   }
   .cv-portfolio .cv-feature-columns > div { min-width: 0; }
   .cv-portfolio .cv-team-result { border-left-color: #7CB2C9; background: #F0F7FA; }
-  .cv-portfolio .cv-project-impact { background: #E6F3F8; }
-  .cv-portfolio .cv-tags span { border-color: var(--brand-line); background: #F4FAFC; color: var(--brand-ink); }
+  .cv-portfolio .cv-project-impact { background: #E9EFF7; }
+  .cv-portfolio .cv-tags span { border-color: var(--brand-line); background: #F5F7FA; color: var(--brand-ink); }
   .cv-portfolio .cv-footer-cta {
     border-color: var(--brand-line) !important;
-    background: linear-gradient(120deg,#fff,#EAF6FA) !important;
+    background: linear-gradient(120deg,#fff,#EDF2F8) !important;
   }
 }
 

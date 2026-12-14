@@ -1,12 +1,12 @@
 /* Primary brand color override */
 :root {
-  --accent: #2493bf;
-  --blue: #2493bf;
-  --cyan: #2493bf;
-  --polish-cyan: #2493bf;
-  --polish-blue: #2493bf;
-  --polish-violet: #2493bf;
-  --polish-gradient: linear-gradient(112deg, #2493bf 0%, #2493bf 100%);
+  --accent: #395A86;
+  --blue: #395A86;
+  --cyan: #395A86;
+  --polish-cyan: #395A86;
+  --polish-blue: #395A86;
+  --polish-violet: #395A86;
+  --polish-gradient: linear-gradient(112deg, #395A86 0%, #395A86 100%);
 }
 a:hover,
 nav a:hover,
@@ -21,65 +21,65 @@ nav a:hover,
 .site-header nav a[aria-current="location"],
 .site-header .logo:hover,
 .site-header > nav a[aria-current="location"] {
-  color: #2493bf;
+  color: #395A86;
 }
 .eyebrow span,
 .focus span:before,
 .site-header > nav a[aria-current="location"]::after {
-  background: #2493bf;
+  background: #395A86;
 }
 .button,
 .language-toggle,
 .site-header .language-toggle,
 .site-header .menu-button {
-  color: #2493bf;
-  border-color: rgba(36,147,191,.42);
-  background-color: rgba(36,147,191,.07);
+  color: #395A86;
+  border-color: rgba(57,90,134,.42);
+  background-color: rgba(57,90,134,.07);
 }
 .button.primary,
 .hero-actions .button.primary,
 .cv-panel-minimal .button.primary {
-  color: #071426;
-  background: #2493bf !important;
-  border-color: #2493bf;
-  box-shadow: 0 8px 24px rgba(36,147,191,.16);
+  color: #fff;
+  background: #395A86 !important;
+  border-color: #395A86;
+  box-shadow: 0 8px 24px rgba(57,90,134,.16);
 }
 .button.primary:hover,
 .hero-actions .button.primary:hover {
-  color: #071426;
-  background: #36a5d1 !important;
+  color: #fff;
+  background: #304E76 !important;
 }
 a:focus-visible,
 button:focus-visible,
 input:focus,
 textarea:focus {
-  outline-color: #2493bf;
-  border-color: #2493bf;
+  outline-color: #395A86;
+  border-color: #395A86;
 }
-::selection { color: #071426; background: #2493bf; }
-.flow-card::before { background: #2493bf; }
+::selection { color: #fff; background: #395A86; }
+.flow-card::before { background: #395A86; }
 .flow-number,
 .github-project-grid .project-index {
-  color: #2493bf;
-  border-color: rgba(36,147,191,.28);
+  color: #395A86;
+  border-color: rgba(57,90,134,.28);
 }
 #contact .contact-link:hover,
 .skill-grid article:hover,
 .project:hover {
-  border-color: rgba(36,147,191,.48) !important;
+  border-color: rgba(57,90,134,.48) !important;
 }
-#contact .contact-link > svg { color: #2493bf !important; }
+#contact .contact-link > svg { color: #395A86 !important; }
 
 
-/* Consistent #2493bf primary accent across the light hero and portfolio UI. */
+/* Consistent #395A86 primary accent across the light hero and portfolio UI. */
 :root {
-  --accent: #2493bf;
-  --accent-cyan: #2493bf;
-  --blue: #2493bf;
-  --violet: #2493bf;
-  --accent-text: #176782;
-  --gradient: linear-gradient(112deg, #2493bf 0%, #2493bf 100%);
-  --polish-gradient: linear-gradient(112deg, #2493bf 0%, #2493bf 100%);
+  --accent: #395A86;
+  --accent-cyan: #395A86;
+  --blue: #395A86;
+  --violet: #395A86;
+  --accent-text: #395A86;
+  --gradient: linear-gradient(112deg, #395A86 0%, #395A86 100%);
+  --polish-gradient: linear-gradient(112deg, #395A86 0%, #395A86 100%);
 }
 #top .eyebrow,
 #top .flow-kicker,
@@ -91,40 +91,40 @@ textarea:focus {
 .skill-grid article > span,
 #contact .contact-link > span,
 #contact .contact-link > b {
-  color: #2493bf !important;
+  color: #395A86 !important;
 }
 #top .hero h1 em {
-  color: #2493bf !important;
+  color: #395A86 !important;
   background: none !important;
-  -webkit-text-fill-color: #2493bf !important;
+  -webkit-text-fill-color: #395A86 !important;
 }
 #top .hero-actions .button.primary {
-  border-color: #2493bf !important;
-  background: #2493bf !important;
-  color: #071426 !important;
-  box-shadow: 0 8px 24px rgba(36,147,191,.18) !important;
+  border-color: #395A86 !important;
+  background: #395A86 !important;
+  color: #fff !important;
+  box-shadow: 0 8px 24px rgba(57,90,134,.18) !important;
 }
 #top .hero-actions .button.primary:hover {
-  border-color: #1d7fa6 !important;
-  background: #1d7fa6 !important;
+  border-color: #304E76 !important;
+  background: #304E76 !important;
   color: #FFFFFF !important;
 }
 #top .flow-card::before,
 #top .flow-number {
-  border-color: rgba(36,147,191,.28) !important;
+  border-color: rgba(57,90,134,.28) !important;
 }
 #top .flow-card::before {
-  background: #2493bf !important;
+  background: #395A86 !important;
 }
 #top .flow-number {
-  background: rgba(36,147,191,.09) !important;
+  background: rgba(57,90,134,.09) !important;
 }
 #top .flow-card-bottom span {
-  border-color: rgba(36,147,191,.20) !important;
-  background: rgba(36,147,191,.06) !important;
+  border-color: rgba(57,90,134,.20) !important;
+  background: rgba(57,90,134,.06) !important;
 }
 #top .hero-visual::before {
-  background: linear-gradient(130deg, rgba(36,147,191,.14), rgba(36,147,191,.08)) !important;
+  background: linear-gradient(130deg, rgba(57,90,134,.14), rgba(57,90,134,.08)) !important;
 }
 
 
@@ -132,71 +132,71 @@ textarea:focus {
 #top h1 em,
 #top .hero-copy h1 em,
 #top h1[data-i18n-html="heroTitle"] em {
-  color: #2493bf !important;
+  color: #395A86 !important;
   background: none !important;
   background-image: none !important;
   -webkit-background-clip: border-box !important;
   background-clip: border-box !important;
-  -webkit-text-fill-color: #2493bf !important;
-  text-fill-color: #2493bf !important;
+  -webkit-text-fill-color: #395A86 !important;
+  text-fill-color: #395A86 !important;
 }
 
 
 /* Hero banner background: soft light tint derived from the exact brand blue. */
 #top.hero {
-  border-color: rgba(36,147,191,.24) !important;
+  border-color: rgba(57,90,134,.24) !important;
   background:
-    radial-gradient(ellipse at 86% 16%, rgba(36,147,191,.18), transparent 40%),
-    radial-gradient(ellipse at 8% 100%, rgba(36,147,191,.10), transparent 44%),
-    linear-gradient(132deg, #FFFFFF 0%, #F4FAFC 54%, #EAF6FA 100%) !important;
+    radial-gradient(ellipse at 86% 16%, rgba(57,90,134,.18), transparent 40%),
+    radial-gradient(ellipse at 8% 100%, rgba(57,90,134,.10), transparent 44%),
+    linear-gradient(132deg, #FFFFFF 0%, #F5F7FA 54%, #EDF2F8 100%) !important;
   background-image:
-    radial-gradient(ellipse at 86% 16%, rgba(36,147,191,.18), transparent 40%),
-    radial-gradient(ellipse at 8% 100%, rgba(36,147,191,.10), transparent 44%),
-    linear-gradient(132deg, #FFFFFF 0%, #F4FAFC 54%, #EAF6FA 100%) !important;
+    radial-gradient(ellipse at 86% 16%, rgba(57,90,134,.18), transparent 40%),
+    radial-gradient(ellipse at 8% 100%, rgba(57,90,134,.10), transparent 44%),
+    linear-gradient(132deg, #FFFFFF 0%, #F5F7FA 54%, #EDF2F8 100%) !important;
   box-shadow: 0 24px 68px rgba(36,104,132,.12), inset 0 1px 0 rgba(255,255,255,.94) !important;
 }
 #top.hero::before {
   background-image:
-    linear-gradient(rgba(36,147,191,.075) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(36,147,191,.075) 1px, transparent 1px) !important;
+    linear-gradient(rgba(57,90,134,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(57,90,134,.075) 1px, transparent 1px) !important;
 }
 #top.hero::after {
-  border-color: rgba(36,147,191,.18) !important;
-  box-shadow: 0 0 0 28px rgba(36,147,191,.035), 0 0 0 58px rgba(36,147,191,.022) !important;
+  border-color: rgba(57,90,134,.18) !important;
+  box-shadow: 0 0 0 28px rgba(57,90,134,.035), 0 0 0 58px rgba(57,90,134,.022) !important;
 }
 
 
-/* Brand consistency pass: keep every key portfolio accent on #2493bf. */
+/* Brand consistency pass: keep every key portfolio accent on #395A86. */
 :root{
-  --accent:#2493bf;
-  --accent-cyan:#2493bf;
-  --blue:#2493bf;
-  --cyan:#2493bf;
-  --violet:#2493bf;
-  --polish-cyan:#2493bf;
-  --polish-blue:#2493bf;
-  --polish-violet:#2493bf;
-  --gradient:linear-gradient(112deg,#2493bf 0%,#2493bf 100%);
-  --polish-gradient:linear-gradient(112deg,#2493bf 0%,#2493bf 100%);
+  --accent:#395A86;
+  --accent-cyan:#395A86;
+  --blue:#395A86;
+  --cyan:#395A86;
+  --violet:#395A86;
+  --polish-cyan:#395A86;
+  --polish-blue:#395A86;
+  --polish-violet:#395A86;
+  --gradient:linear-gradient(112deg,#395A86 0%,#395A86 100%);
+  --polish-gradient:linear-gradient(112deg,#395A86 0%,#395A86 100%);
 }
 #top.hero{
-  border-color:rgba(36,147,191,.24)!important;
+  border-color:rgba(57,90,134,.24)!important;
   background:
-    radial-gradient(ellipse at 87% 14%,rgba(36,147,191,.16),transparent 38%),
-    radial-gradient(ellipse at 8% 100%,rgba(36,147,191,.09),transparent 42%),
+    radial-gradient(ellipse at 87% 14%,rgba(57,90,134,.16),transparent 38%),
+    radial-gradient(ellipse at 8% 100%,rgba(57,90,134,.09),transparent 42%),
     linear-gradient(132deg,#FCFEFF 0%,#F5FAFC 54%,#EEF7FA 100%)!important;
 }
 #top.hero::before{
   background-image:
-    linear-gradient(rgba(36,147,191,.065) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(36,147,191,.065) 1px,transparent 1px)!important;
+    linear-gradient(rgba(57,90,134,.065) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(57,90,134,.065) 1px,transparent 1px)!important;
 }
-#top.hero::after{border-color:rgba(36,147,191,.18)!important}
-#top .eyebrow{border-color:rgba(36,147,191,.24)!important;background:rgba(36,147,191,.07)!important;color:#176782!important}
-#top .hero h1 em{color:#2493bf!important;background:none!important;-webkit-text-fill-color:#2493bf!important}
-#top .hero-actions .button.primary{background:#2493bf!important;border-color:#2493bf!important;color:#071426!important}
-#top .hero-actions .button.primary:hover{background:#1d7fa6!important;border-color:#1d7fa6!important;color:#fff!important}
-#top .flow-card::before{background:#2493bf!important}
-#top .flow-kicker,#top .flow-number{color:#2493bf!important}
-#top .flow-number{border-color:rgba(36,147,191,.28)!important;background:rgba(36,147,191,.08)!important}
-#top .flow-card-bottom span{border-color:rgba(36,147,191,.2)!important;background:rgba(36,147,191,.06)!important}
+#top.hero::after{border-color:rgba(57,90,134,.18)!important}
+#top .eyebrow{border-color:rgba(57,90,134,.24)!important;background:rgba(57,90,134,.07)!important;color:#395A86!important}
+#top .hero h1 em{color:#395A86!important;background:none!important;-webkit-text-fill-color:#395A86!important}
+#top .hero-actions .button.primary{background:#395A86!important;border-color:#395A86!important;color: #fff!important}
+#top .hero-actions .button.primary:hover{background:#304E76!important;border-color:#304E76!important;color:#fff!important}
+#top .flow-card::before{background:#395A86!important}
+#top .flow-kicker,#top .flow-number{color:#395A86!important}
+#top .flow-number{border-color:rgba(57,90,134,.28)!important;background:rgba(57,90,134,.08)!important}
+#top .flow-card-bottom span{border-color:rgba(57,90,134,.2)!important;background:rgba(57,90,134,.06)!important}

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
 <title id="title">ET — Erfan Tahmasebi</title>
 <desc id="desc">Clean blue and black ET monogram on a pale blue background.</desc>
-<rect x="5" y="5" width="118" height="118" rx="29" fill="#F4FAFF" stroke="#2493BF" stroke-width="4"/>
+<rect x="5" y="5" width="118" height="118" rx="29" fill="#F4FAFF" stroke="#395A86" stroke-width="4"/>
 <path d="M25 29H71V43H41V55H66V69H41V83H71V97H25Z" fill="#000000"/>
-<path d="M76 29H105V43H97V97H82V43H76Z" fill="#2493BF"/>
-<path d="M25 108H103" stroke="#2493BF" stroke-width="3" stroke-linecap="round"/>
-<circle cx="105" cy="21" r="5" fill="#2493BF"/>
+<path d="M76 29H105V43H97V97H82V43H76Z" fill="#395A86"/>
+<path d="M25 108H103" stroke="#395A86" stroke-width="3" stroke-linecap="round"/>
+<circle cx="105" cy="21" r="5" fill="#395A86"/>
 </svg>
