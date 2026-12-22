@@ -1,0 +1,68 @@
+/* One-page print summary; the full pages and navigation remain on screen. */
+.print-cv { display: none !important; }
+@font-face {
+  font-family: "Open Sans CV";
+  src: url("OpenSans-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: "Open Sans CV";
+  src: url("OpenSans-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+}
+@media print {
+  @page { size: A4 portrait; margin: 0; }
+  html, body.print-ready {
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  body.print-ready > :not(.print-cv) { display: none !important; }
+  body.print-ready > .print-cv {
+    display: block !important;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13mm 16mm 12mm;
+    color: #000 !important;
+    background: #fff !important;
+    font: 400 11pt/1.26 "Open Sans CV", "Open Sans", Arial, sans-serif !important;
+  }
+  html[lang="sv"] body.print-ready > .print-cv[lang="en"],
+  html[lang="en"] body.print-ready > .print-cv[lang="sv"] { display: none !important; }
+  body.print-ready .print-cv :is(h1,h2,h3,p,a,li,span) {
+    background: none !important;
+    color: #000 !important;
+    font-family: inherit !important;
+    -webkit-text-fill-color: currentColor !important;
+  }
+  body.print-ready .print-cv h1 { font-size: 25pt !important; font-weight: 700; line-height: 1.15; margin: 0 0 1.7mm; }
+  body.print-ready .print-cv .pc-role { font-size: 12pt; font-weight: 700; }
+  body.print-ready .print-cv .pc-lia { font-weight: 700; margin: 1.1mm 0 2.2mm; }
+  body.print-ready .print-cv .pc-contact { font-size: 9.5pt; line-height: 1.45; }
+  body.print-ready .print-cv p { margin: 0; font-size: 11pt; line-height: 1.26; }
+  body.print-ready .print-cv .pc-section { margin-top: 3mm; padding: 0 !important; break-inside: avoid; border: 0; }
+  body.print-ready .print-cv h2 {
+    margin: 0 0 1.1mm;
+    padding: 0 0 .7mm;
+    border-bottom: .35pt solid #b5b5b5;
+    font-size: 12.5pt !important;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+  body.print-ready .print-cv h3 { margin: 0; font-size: 11pt !important; line-height: 1.26; font-weight: 700; }
+  body.print-ready .print-cv .pc-entry { display: flex; justify-content: space-between; gap: 4mm; }
+  body.print-ready .print-cv .pc-entry span { white-space: nowrap; flex-shrink: 0; font-size: 9.5pt; line-height: 1.45; }
+  body.print-ready .print-cv ul { margin: .55mm 0 1.1mm; padding: 0 0 0 4.7mm; }
+  body.print-ready .print-cv li { margin: .45mm 0; padding: 0; font-size: 11pt; line-height: 1.26; }
+  body.print-ready .print-cv a { font-size: inherit; text-decoration: none; }
+  body.print-ready .print-cv .pc-job { margin: .2mm 0 1.1mm; }
+}
