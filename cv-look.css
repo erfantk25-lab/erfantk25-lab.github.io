@@ -43,13 +43,13 @@ body.cv-look #main #top.hero {
 body.cv-look #main #top .hero-actions .button.primary,
 body.cv-look #main #cv .cv-actions .button.primary,
 body.cv-look #main #projects .project-featured-copy .project-index {
-  background: #e9eff7 !important;
-  border-color: #9caec6 !important;
+  background: #fff !important;
+  border-color: #000 !important;
   color: #000 !important;
 }
 body.cv-look #main :is(#top, #cv) .button.primary:hover {
-  background: #dce5f1 !important;
-  border-color: #395a86 !important;
+  background: #f2f2f2 !important;
+  border-color: #000 !important;
 }
 body.cv-look #main #contact {
   background: #fff !important;
