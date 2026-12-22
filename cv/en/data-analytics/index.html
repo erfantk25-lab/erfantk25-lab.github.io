@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="MLOps Engineering student with project-based experience in Python, SQL, data processing and data-quality practices. Worked with Pandas, Pandera, statistical data-drift checks, ML models and databases such as PostgreSQL and TimescaleDB across projects.">
-  <meta name="theme-color" content="#071426">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="CV – Erfan Tahmasebi">
   <meta property="og:description" content="MLOps Engineering student with project-based experience in Python, ML serving, CI/CD and infrastructure.">
   <meta property="og:type" content="profile">
@@ -15,18 +15,21 @@
   <link rel="alternate" hreflang="sv" href="https://erfantk25-lab.github.io/cv/">
   <link rel="alternate" hreflang="en" href="https://erfantk25-lab.github.io/cv/en/">
   <link rel="alternate" hreflang="x-default" href="https://erfantk25-lab.github.io/cv/">
-  <link rel="icon" href="../../../assets/brand/favicon.svg?v=395a86" type="image/svg+xml">
+  <link rel="icon" href="../../../assets/brand/et-open-sans.svg?v=1" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../../cv.css?v=395a86">
   <title>CV – Erfan Tahmasebi | DATA-ANALYTICS | English</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap" media="screen">
+  <link rel="stylesheet" href="../../cv-monochrome.css?v=1" media="screen">
+  <link rel="stylesheet" href="../../project-visuals.css?v=1">
 </head>
-<body>
+<body class="cv-monochrome">
   <div class="cv-shell">
     <header class="cv-header">
       <a class="cv-brand" href="../../../" aria-label="Back to portfolio">
-        <img src="../../../assets/brand/et-monogram-v2.svg?v=395a86" alt="">
+        <picture><source media="screen" srcset="../../../assets/brand/et-open-sans.svg?v=1"><img src="../../../assets/brand/et-monogram-v2.svg?v=395a86" alt=""></picture>
         <span>ERFAN TAHMASEBI <small>/ CV</small></span>
       </a>
       <nav class="cv-nav" aria-label="CV navigation"><a href="../../../">Portfolio</a><a href="../">Main CV</a><a href="../ai-ml/">AI / ML</a><a href="../mlops-devops/">MLOps / DevOps</a><a href="../data-analytics/">Data / Analytics</a><button class="cv-print" type="button" onclick="window.print()">Print / Save PDF</button></nav>
@@ -110,8 +113,8 @@
       </section>
 
       <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/taxi-prediction-banner-v3.svg" target="_blank" rel="noopener noreferrer">
-              <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/taxi-prediction-banner-v3.svg" alt="Taxi Prediction project banner" loading="lazy">
+            <a class="cv-project-banner" href="../../../assets/project-banners/taxi-mono.svg" target="_blank" rel="noopener noreferrer">
+              <picture><source media="screen" srcset="../../../assets/project-banners/taxi-mono.svg" width="480" height="144"><img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/taxi-prediction-banner-v3.svg" alt="Taxi Prediction project banner" loading="lazy"></picture>
             </a>
             <div class="cv-project-top"><span class="cv-project-number">03 / 04</span><span class="cv-project-type">INDIVIDUAL PROJECT</span></div>
             <h3>Taxi Prediction – Fullstack ML</h3>
@@ -125,7 +128,27 @@
             <a class="cv-project-link" href="https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN" target="_blank" rel="noopener noreferrer">Open project repository ↗</a>
           </article>
 <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/fastapi-ml-serving-banner.svg" target="_blank" rel="noopener noreferrer">
+            <figure class="docker-size-chart" aria-labelledby="docker-size-caption">
+            <figcaption id="docker-size-caption">
+              <strong class="benchmark-title">Docker image size</strong>
+              <span class="benchmark-subtitle">Uncompressed size</span>
+            </figcaption>
+            <div class="benchmark-bars">
+              <div class="benchmark-row">
+                <span>Before</span>
+                <strong>Approx. 620 MB</strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+              <div class="benchmark-row benchmark-after">
+                <span>After</span>
+                <strong>Approx. 378 MB</strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+            </div>
+            <p class="benchmark-result"><strong>39% smaller in the project benchmark</strong></p>
+            <a class="benchmark-source" href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38">See the team project benchmark (PR #38) ↗</a>
+          </figure>
+            <a class="cv-project-banner cv-original-fastapi-print" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/fastapi-ml-serving-banner.svg" target="_blank" rel="noopener noreferrer">
               <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/fastapi-ml-serving-banner.svg" alt="Customer Churn MLOps project banner" loading="lazy">
             </a>
             <div class="cv-project-top"><span class="cv-project-number">02 / 04</span><span class="cv-project-type">CUSTOMER CHURN · MLOPS</span></div>
@@ -155,8 +178,8 @@
             </details>
           </article>
 <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/edge-computing-banner.svg" target="_blank" rel="noopener noreferrer">
-              <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/edge-computing-banner.svg" alt="Edge Computing project banner" loading="lazy">
+            <a class="cv-project-banner" href="../../../assets/project-banners/edge-mono.svg" target="_blank" rel="noopener noreferrer">
+              <picture><source media="screen" srcset="../../../assets/project-banners/edge-mono.svg" width="480" height="144"><img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/edge-computing-banner.svg" alt="Edge Computing project banner" loading="lazy"></picture>
             </a>
             <div class="cv-project-top"><span class="cv-project-number">04 / 04</span><span class="cv-project-type">TEAM PROJECT · EDGE / IOT</span></div>
             <h3>Edge Computing Project – Smart Grow</h3>
@@ -170,8 +193,8 @@
             <a class="cv-project-link" href="https://github.com/erfantk25-lab/Edge-computing-project-" target="_blank" rel="noopener noreferrer">Open project repository ↗</a>
           </article>
 <article class="cv-project">
-            <a class="cv-project-banner" href="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/study-buddy-banner.svg" target="_blank" rel="noopener noreferrer">
-              <img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/study-buddy-banner.svg" alt="Study Buddy RAG project banner" loading="lazy">
+            <a class="cv-project-banner" href="../../../assets/project-banners/study-buddy-mono.svg" target="_blank" rel="noopener noreferrer">
+              <picture><source media="screen" srcset="../../../assets/project-banners/study-buddy-mono.svg" width="480" height="144"><img src="https://raw.githubusercontent.com/erfantk25-lab/erfantk25-lab/002006e914808b8505aab51a3841622a9e5340ce/study-buddy-banner.svg" alt="Study Buddy RAG project banner" loading="lazy"></picture>
             </a>
             <div class="cv-project-top"><span class="cv-project-number">01 / 04</span><span class="cv-project-type">TEAM PROJECT · FOUR-PERSON TEAM</span></div>
             <h3>Study Buddy RAG – Fullstack LLMOps Project</h3>
