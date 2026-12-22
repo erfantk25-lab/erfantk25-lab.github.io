@@ -67,3 +67,58 @@
   body.cv-monochrome .cv-contact-grid strong { overflow-wrap: anywhere; }
   body.cv-monochrome .cv-pr-details a { text-decoration-color: #888; }
 }
+
+/* Mirror the home portfolio's typography at the same viewport widths. */
+@media screen {
+  body.cv-monochrome {
+    --portfolio-title-size: clamp(38px, 4.1vw, 60px);
+    --portfolio-section-size: clamp(29px, 3.8vw, 44px);
+    --portfolio-feature-size: clamp(25px, 3vw, 37px);
+    --portfolio-card-size: 19px;
+    --portfolio-nav-size: 14px;
+    --portfolio-body-size: 15px;
+    font: 400 var(--portfolio-body-size)/1.72 var(--cv-screen-font);
+  }
+  body.cv-monochrome .cv-shell .cv-hero h1 {
+    font: 700 var(--portfolio-title-size)/1.07 var(--cv-screen-font) !important;
+    letter-spacing: -.05em !important;
+  }
+  body.cv-monochrome .cv-shell .cv-hero h1 em { font: inherit !important; }
+  body.cv-monochrome .cv-shell :is(.cv-section-title,.cv-footer-cta) h2 {
+    font: 700 var(--portfolio-section-size)/1.13 var(--cv-screen-font) !important;
+    letter-spacing: -.045em;
+  }
+  body.cv-monochrome .cv-shell .cv-project h3 {
+    font: 700 var(--portfolio-card-size)/1.30 var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell .cv-project-featured h3 {
+    font: 700 var(--portfolio-feature-size)/1.13 var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell .cv-skill h3 {
+    font: 700 16px/1.35 var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell .cv-entry-top h3 {
+    font: 700 17px/1.35 var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell :is(.cv-summary,.cv-body-copy,.cv-section-title>p,.cv-project p,.cv-project ul,.cv-footer-cta p) {
+    font-size: var(--portfolio-body-size) !important;
+    line-height: 1.65;
+  }
+  body.cv-monochrome .cv-shell :is(.cv-skill p,.cv-skill-note,.cv-timeline-card p,.cv-timeline-card ul) {
+    font-size: 13px !important;
+    line-height: 1.65;
+  }
+  body.cv-monochrome .cv-shell .cv-nav a {
+    font: 600 var(--portfolio-nav-size)/1.35 var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell :is(.cv-print,.cv-menu) {
+    font: 600 12px/1.35 var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell .cv-brand { font-size: 11px !important; }
+  body.cv-monochrome .cv-shell .docker-size-chart .benchmark-result { font-size: 15px !important; }
+}
+@media screen and (max-width: 620px) {
+  body.cv-monochrome { --portfolio-title-size: clamp(31px, 8.6vw, 45px); }
+  body.cv-monochrome .cv-shell .cv-hero h1 { letter-spacing: -.045em !important; }
+  body.cv-monochrome .cv-nav a { white-space: normal; }
+}
