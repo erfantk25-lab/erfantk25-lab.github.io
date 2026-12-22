@@ -30,5 +30,6 @@
       section.focus({preventScroll: true});
     }
   }));
-  window.matchMedia('(min-width: 901px)').addEventListener('change', () => setOpen(false));
+  const desktop = window.matchMedia('(min-width: 1101px)');
+  desktop.addEventListener('change', () => setOpen(false));
 })();

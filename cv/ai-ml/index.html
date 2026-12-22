@@ -21,18 +21,25 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap" media="screen">
   <link rel="stylesheet" href="../cv-monochrome.css?v=4" media="screen">
   <link rel="stylesheet" href="../project-visuals.css?v=1">
+  <link rel="stylesheet" href="../navigation.css?v=1">
+  <script src="../portfolio-cv.js?v=2" defer></script>
 </head>
 <body class="cv-monochrome">
+  <a class="cv-skip" href="#cv-main">Hoppa till CV:t</a>
   <div class="cv-shell">
     <header class="cv-header">
       <a class="cv-brand" href="../../" aria-label="Tillbaka till portfolion">
         <picture><source media="screen" srcset="../../assets/brand/et-open-sans.svg?v=1"><img src="../../assets/brand/et-monogram-v2.svg?v=395a86" alt=""></picture>
         <span>ERFAN TAHMASEBI <small>/ CV</small></span>
       </a>
-      <nav class="cv-nav" aria-label="CV-navigation"><a href="../">Huvud-CV</a><a href="../ai-ml/">AI / ML</a><a href="../mlops-devops/">MLOps / DevOps</a><a href="../data-analytics/">Data / Analytics</a><button class="cv-print" type="button" onclick="window.print()">Skriv ut / Spara PDF</button></nav>
+      <div class="cv-mobile-actions">
+        <button class="cv-print cv-print-compact" type="button" aria-label="Skriv ut eller spara som PDF" onclick="window.print()">PDF</button>
+        <button class="cv-menu" type="button" aria-expanded="false" aria-controls="cv-nav">Meny</button>
+      </div>
+      <nav class="cv-nav" id="cv-nav" aria-label="CV-navigation"><a href="../../">Portfolio</a><a href="../">Huvud-CV</a><a href="../ai-ml/" aria-current="page">AI / ML</a><a href="../mlops-devops/">MLOps / DevOps</a><a href="../data-analytics/">Data / Analytics</a><a href="#projects">Projekt</a><a href="../en/ai-ml/" hreflang="en">English</a><button class="cv-print" type="button" onclick="window.print()">Skriv ut / Spara PDF</button></nav>
     </header>
 
-    <main>
+    <main id="cv-main">
       <section class="cv-hero" aria-labelledby="cv-name">
         <div class="cv-hero-meta">
           <span class="cv-kicker">MLOPS ENGINEERING · STOCKHOLM</span>

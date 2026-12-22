@@ -227,3 +227,13 @@ body.cv-look #main #projects .project-thumbnail img {
   height: 100%;
   object-fit: contain;
 }
+
+/* Consistent touch targets and neutral keyboard focus in the portfolio menu. */
+body.cv-look .site-header #site-nav a { min-height: 44px; }
+body.cv-look .site-header :is(a, button):focus-visible {
+  outline: 2px solid #000 !important;
+  outline-offset: 3px;
+}
+@media (max-width: 1100px) {
+  body.cv-look .site-header #site-nav a:is(:hover,[aria-current="location"]) { background: #f2f2f2; }
+}

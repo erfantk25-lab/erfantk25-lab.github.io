@@ -1,0 +1,101 @@
+/* Shared desktop and mobile controls for the eight CV routes. */
+@media screen {
+  html { scroll-padding-top: 85px; }
+  body.cv-monochrome .cv-skip {
+    display: block;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 60;
+    padding: 8px 14px;
+    background: #fff;
+    color: #000 !important;
+    border: 1px solid #000;
+    border-radius: 6px;
+  }
+  body.cv-monochrome .cv-skip:not(:focus) {
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  body.cv-monochrome .cv-header .cv-nav { gap: clamp(8px, 1.15vw, 18px); }
+  body.cv-monochrome .cv-header .cv-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 0;
+  }
+  body.cv-monochrome .cv-header .cv-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: .35em;
+  }
+  body.cv-monochrome .cv-header .cv-mobile-actions,
+  body.cv-monochrome .cv-header .cv-menu { display: none; }
+}
+@media screen and (max-width: 1100px) {
+  body.cv-monochrome .cv-header.cv-menu-enabled {
+    position: sticky;
+    top: 0;
+    min-height: 64px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-mobile-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 6px;
+    align-items: center;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-mobile-actions :is(.cv-print,.cv-menu) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 6px 9px;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% - 1px);
+    inset-inline: -1px;
+    z-index: 1;
+    max-height: calc(100dvh - 74px);
+    margin: 0;
+    padding: 8px;
+    overflow: auto;
+    border: 1px solid #dedede;
+    border-radius: 0 0 12px 12px;
+    background: #fff;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-nav.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-nav a {
+    padding: 6px 12px;
+    border-radius: 6px;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-nav a:hover,
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-nav a[aria-current="page"] {
+    background: #f2f2f2;
+  }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-nav > .cv-print { display: none; }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-brand { min-width: 0; gap: 6px; }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-brand picture { flex: 0 0 auto; }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-brand span { white-space: normal; }
+}
+@media screen and (max-width: 380px) {
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-brand img { width: 29px; height: 29px; }
+  body.cv-monochrome .cv-header.cv-menu-enabled .cv-brand small { display: none; }
+}
+@media print {
+  .cv-skip, .cv-mobile-actions { display: none !important; }
+}
