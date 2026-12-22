@@ -37,7 +37,7 @@ body.cv-look #main :is(h1, h2, h3) em {
   -webkit-text-fill-color: currentColor !important;
 }
 body.cv-look #main #top.hero {
-  background: linear-gradient(135deg, #fff, #f8f9fb) !important;
+  background: #fff !important;
   border-color: #d9dce1 !important;
 }
 body.cv-look #main #top .hero-actions .button.primary,
@@ -59,3 +59,21 @@ body.cv-look #main #contact .contact-link > strong {
   color: #000 !important;
   overflow-wrap: anywhere;
 }
+
+/* White paper surfaces, including the hero and nested cards. Keep borders,
+   functional accents and images; remove decorative surface gradients. */
+html:has(body.cv-look),
+body.cv-look,
+body.cv-look .site-header,
+body.cv-look #main :is(section, .band, .flow-card, .flow-steps li, .skill-grid article, .journey-list article, .cv-panel-minimal, .contact-link),
+body.cv-look #main #top :is(.flow-card, .flow-steps li, .availability, .eyebrow),
+body.cv-look #main #projects :is(.github-project-grid .project, .project-featured) {
+  background: #fff !important;
+}
+body.cv-look #main #top.hero::before,
+body.cv-look #main #top.hero::after,
+body.cv-look #main #top .hero-visual::before,
+body.cv-look #main #top .flow-orbit {
+  display: none !important;
+}
+body.cv-look #main #top .flow-card-footnote { color: #000 !important; }
