@@ -95,3 +95,17 @@ body.cv-look .site-header #site-nav a::after {
 body.cv-look #main #projects .project-featured {
   box-shadow: inset 0 3px 0 #000, 0 14px 34px rgb(0 0 0 / 8%);
 }
+
+/* Keep the language switch and its mobile menu companion monochrome. */
+body.cv-look .site-header > :is(.language-toggle, .menu-button) {
+  color: #000 !important;
+  border-color: #000 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+body.cv-look .site-header > :is(.language-toggle, .menu-button):hover {
+  background: #f2f2f2 !important;
+}
+body.cv-look .site-header > :is(.language-toggle, .menu-button):focus-visible {
+  outline-color: #000;
+}
