@@ -42,7 +42,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap">
-  <link rel="stylesheet" href="cv-look.css?v=7">
+  <link rel="stylesheet" href="cv-look.css?v=8">
 </head>
 <body class="cv-look">
   <a class="skip-link" href="#main" data-i18n="skip">Hoppa till innehåll</a>
@@ -163,12 +163,26 @@
       </div>
       <div class="project-grid github-project-grid">
         <article class="project project-featured">
-          <a class="project-banner" href="assets/project-banners/fastapi-ml-serving.svg?v=395a86" target="_blank" rel="noreferrer" aria-label="Open FastAPI Docker ML Serving project banner">
-            <picture>
-              <source media="(max-width: 900px)" srcset="assets/project-banners/fastapi-ml-serving-mobile.svg?v=395a86" width="360" height="196">
-              <img width="1500" height="320" src="assets/project-banners/fastapi-ml-serving.svg?v=395a86" alt="FastAPI Docker ML Serving project banner" loading="lazy">
-            </picture>
-          </a>
+          <figure class="docker-size-chart" aria-labelledby="docker-size-caption">
+            <figcaption id="docker-size-caption">
+              <strong class="benchmark-title"><span lang="sv" class="benchmark-sv">Storlek på Docker-image</span><span lang="en" class="benchmark-en">Docker image size</span></strong>
+              <span class="benchmark-subtitle"><span lang="sv" class="benchmark-sv">Okomprimerad storlek</span><span lang="en" class="benchmark-en">Uncompressed size</span></span>
+            </figcaption>
+            <div class="benchmark-bars">
+              <div class="benchmark-row">
+                <span><span lang="sv" class="benchmark-sv">Före</span><span lang="en" class="benchmark-en">Before</span></span>
+                <strong><span lang="sv" class="benchmark-sv">ca 620 MB</span><span lang="en" class="benchmark-en">Approx. 620 MB</span></strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+              <div class="benchmark-row benchmark-after">
+                <span><span lang="sv" class="benchmark-sv">Efter</span><span lang="en" class="benchmark-en">After</span></span>
+                <strong><span lang="sv" class="benchmark-sv">ca 378 MB</span><span lang="en" class="benchmark-en">Approx. 378 MB</span></strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+            </div>
+            <p class="benchmark-result"><strong><span lang="sv" class="benchmark-sv">39 % mindre i projektets mätning</span><span lang="en" class="benchmark-en">39% smaller in the project benchmark</span></strong></p>
+            <a class="benchmark-source" href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38"><span lang="sv" class="benchmark-sv">Se jämförelsen i grupprojektet (PR #38) ↗</span><span lang="en" class="benchmark-en">See the team project benchmark (PR #38) ↗</span></a>
+          </figure>
           <div class="project-featured-copy">
             <div class="project-index">01 / 04</div>
             <p class="tag">MLOPS CASE STUDY · CUSTOMER CHURN</p>
