@@ -125,8 +125,8 @@
 
 /* The home page lead is one step larger than its regular body copy. */
 @media screen {
-  body.cv-monochrome .cv-shell .cv-summary { font-size: 17px !important; }
+  body.cv-monochrome .cv-shell .cv-hero .cv-summary { font-size: 17px !important; }
 }
 @media screen and (max-width: 620px) {
-  body.cv-monochrome .cv-shell .cv-summary { font-size: 15px !important; }
+  body.cv-monochrome .cv-shell .cv-hero .cv-summary { font-size: 15px !important; }
 }
