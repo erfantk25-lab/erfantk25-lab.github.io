@@ -86,3 +86,12 @@ body.cv-look :is(.site-header, footer) .logo {
 }
 body.cv-look .site-header .logo img,
 body.cv-look footer .logo img { filter: none; }
+
+/* Monochrome decorative rules, matching the rest of the portfolio. */
+body.cv-look #main #top .flow-card::before,
+body.cv-look .site-header #site-nav a::after {
+  background: #000 !important;
+}
+body.cv-look #main #projects .project-featured {
+  box-shadow: inset 0 3px 0 #000, 0 14px 34px rgb(0 0 0 / 8%);
+}
