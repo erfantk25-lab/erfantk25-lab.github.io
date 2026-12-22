@@ -1,0 +1,69 @@
+/* On-screen CV palette, shared by /cv/ and /cv/en/. Not loaded for print. */
+@media screen {
+  :root {
+    --cv-screen-font: "Open Sans", Arial, sans-serif;
+    --body: var(--cv-screen-font);
+    --heading: var(--cv-screen-font);
+    --mono: var(--cv-screen-font);
+    --cv-body: var(--cv-screen-font);
+    --cv-heading: var(--cv-screen-font);
+    --cv-mono: var(--cv-screen-font);
+    --ink: #000;
+    --text: #000;
+    --muted: #000;
+    --muted-soft: #000;
+    --accent-text: #000;
+    --bg: #fff;
+    --surface: #fff;
+    --surface-soft: #fff;
+    --line: #dedede;
+  }
+  html, body.cv-monochrome {
+    color-scheme: light;
+    color: #000 !important;
+    background: #fff !important;
+  }
+  body.cv-monochrome {
+    --brand-primary: #000;
+    --brand-ink: #000;
+    --brand-tint: #fff;
+    --brand-line: #dedede;
+    --slate: #000;
+    --navy: #000;
+    font-family: var(--cv-screen-font);
+  }
+  body.cv-monochrome .cv-shell :is(h1,h2,h3,h4,p,li,ul,a,button,strong,span,small,summary,em, figcaption),
+  body.cv-monochrome .cv-nav a:hover,
+  body.cv-monochrome .cv-timeline-card li::marker {
+    color: #000 !important;
+    font-family: var(--cv-screen-font) !important;
+  }
+  body.cv-monochrome .cv-shell :is(h1,h2,h3) { font-weight: 700 !important; }
+  body.cv-monochrome .cv-hero h1 em {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    background: none !important;
+    -webkit-text-fill-color: currentColor !important;
+    font-style: normal;
+    font-weight: inherit;
+  }
+  body.cv-monochrome .cv-hero h1 { overflow-wrap: anywhere; }
+  body.cv-monochrome .cv-brand { font-weight: 700; }
+  body.cv-monochrome .cv-brand picture { display: flex; flex: none; }
+  body.cv-monochrome .cv-brand img { filter: none; }
+  body.cv-monochrome :is(.cv-header,.cv-hero,.cv-nav,.cv-status,.cv-contact-grid a,.cv-highlights,.cv-skill,.cv-project,.cv-timeline-card,.cv-project-banner,.cv-tags span,.cv-footer-cta,.cv-footer-cta>a,.cv-project-impact,.cv-team-result,.cv-print,.cv-menu) {
+    background: #fff !important;
+    border-color: #dedede !important;
+    box-shadow: none !important;
+  }
+  body.cv-monochrome :is(.cv-project-impact,.cv-team-result) { border-left-color: #000 !important; }
+  body.cv-monochrome :is(.cv-print,.cv-menu,.cv-footer-cta>a) { border: 1px solid #000 !important; }
+  body.cv-monochrome :is(.cv-print,.cv-menu,.cv-footer-cta>a):hover { background: #f2f2f2 !important; }
+  body.cv-monochrome .cv-status i { background: #000; box-shadow: none; }
+  body.cv-monochrome :is(.cv-contact-grid a,.cv-project,.cv-skill):hover { border-color: #000 !important; }
+  body.cv-monochrome :is(a,button,summary):focus-visible { outline-color: #000 !important; }
+  body.cv-monochrome :is(.cv-project-banner img,.cv-skill img) { filter: grayscale(1); }
+  body.cv-monochrome .cv-contact-grid strong { overflow-wrap: anywhere; }
+  body.cv-monochrome .cv-pr-details a { text-decoration-color: #888; }
+}
