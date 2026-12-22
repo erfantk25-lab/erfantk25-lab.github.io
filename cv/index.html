@@ -23,6 +23,7 @@
   <title>CV – Erfan Tahmasebi</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap" media="screen">
   <link rel="stylesheet" href="../cv/cv-monochrome.css?v=1" media="screen">
+  <link rel="stylesheet" href="./project-visuals.css?v=1">
 </head>
 <body class="cv-portfolio cv-monochrome">
   <a class="cv-skip" href="#cv-main">Hoppa till CV:t</a>
@@ -105,11 +106,28 @@
         <div class="cv-section-title"><span>03</span><h2>Utvalda projekt</h2><p>Samma projekturval och ordning som i portfolion</p></div>
         <div class="cv-project-grid">
           <article class="cv-project cv-project-featured">
-            <a class="cv-project-banner" href="../assets/project-banners/fastapi-ml-serving.svg?v=395a86" target="_blank" rel="noopener noreferrer">
-              <picture>
-                <source media="screen and (max-width: 760px)" srcset="../assets/project-banners/fastapi-ml-serving-mobile.svg?v=395a86" width="360" height="196">
-                <img src="../assets/project-banners/fastapi-ml-serving.svg?v=395a86" width="1500" height="320" alt="FastAPI Docker ML Serving projektbanner" loading="lazy">
-              </picture>
+            <figure class="docker-size-chart" aria-labelledby="docker-size-caption">
+            <figcaption id="docker-size-caption">
+              <strong class="benchmark-title">Storlek på Docker-image</strong>
+              <span class="benchmark-subtitle">Okomprimerad storlek</span>
+            </figcaption>
+            <div class="benchmark-bars">
+              <div class="benchmark-row">
+                <span>Före</span>
+                <strong>ca 620 MB</strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+              <div class="benchmark-row benchmark-after">
+                <span>Efter</span>
+                <strong>ca 378 MB</strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+            </div>
+            <p class="benchmark-result"><strong>39 % mindre i projektets mätning</strong></p>
+            <a class="benchmark-source" href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38">Se jämförelsen i grupprojektet (PR #38) ↗</a>
+          </figure>
+            <a class="cv-project-banner cv-original-fastapi-print" href="../assets/project-banners/fastapi-ml-serving.svg?v=395a86" target="_blank" rel="noopener noreferrer">
+              <img src="../assets/project-banners/fastapi-ml-serving.svg?v=395a86" width="1500" height="320" alt="FastAPI Docker ML Serving projektbanner" loading="lazy">
             </a>
             <div class="cv-project-top"><span class="cv-project-number">01 / 04</span><span class="cv-project-type">CUSTOMER CHURN · MLOPS</span></div>
             <h3>FastAPI Docker ML Serving</h3>
@@ -145,8 +163,8 @@
           </article>
 
           <article class="cv-project">
-            <a class="cv-project-banner" href="../assets/project-banners/taxi-prediction-banner-v3.svg?v=395a86" target="_blank" rel="noopener noreferrer">
-              <img src="../assets/project-banners/taxi-prediction-banner-v3.svg?v=395a86" alt="Taxi Prediction projektbanner" loading="lazy">
+            <a class="cv-project-banner" href="../assets/project-banners/taxi-mono.svg" target="_blank" rel="noopener noreferrer">
+              <picture><source media="screen" srcset="../assets/project-banners/taxi-mono.svg" width="480" height="144"><img src="../assets/project-banners/taxi-prediction-banner-v3.svg?v=395a86" alt="Taxi Prediction projektbanner" loading="lazy"></picture>
             </a>
             <div class="cv-project-top"><span class="cv-project-number">02 / 04</span><span class="cv-project-type">INDIVIDUELLT PROJEKT</span></div>
             <h3>Taxi Prediction – Fullstack ML</h3>
@@ -161,8 +179,8 @@
           </article>
 
           <article class="cv-project">
-            <a class="cv-project-banner" href="../assets/project-banners/study-buddy-banner.svg?v=395a86" target="_blank" rel="noopener noreferrer">
-              <img src="../assets/project-banners/study-buddy-banner.svg?v=395a86" alt="Study Buddy RAG projektbanner" loading="lazy">
+            <a class="cv-project-banner" href="../assets/project-banners/study-buddy-mono.svg" target="_blank" rel="noopener noreferrer">
+              <picture><source media="screen" srcset="../assets/project-banners/study-buddy-mono.svg" width="480" height="144"><img src="../assets/project-banners/study-buddy-banner.svg?v=395a86" alt="Study Buddy RAG projektbanner" loading="lazy"></picture>
             </a>
             <div class="cv-project-top"><span class="cv-project-number">03 / 04</span><span class="cv-project-type">GRUPPROJEKT · TEAM OM FYRA</span></div>
             <h3>Study Buddy RAG – Fullstack LLMOps Project</h3>
@@ -179,8 +197,8 @@
           </article>
 
           <article class="cv-project">
-            <a class="cv-project-banner" href="../assets/project-banners/edge-computing-banner.svg?v=395a86" target="_blank" rel="noopener noreferrer">
-              <img src="../assets/project-banners/edge-computing-banner.svg?v=395a86" alt="Edge Computing projektbanner" loading="lazy">
+            <a class="cv-project-banner" href="../assets/project-banners/edge-mono.svg" target="_blank" rel="noopener noreferrer">
+              <picture><source media="screen" srcset="../assets/project-banners/edge-mono.svg" width="480" height="144"><img src="../assets/project-banners/edge-computing-banner.svg?v=395a86" alt="Edge Computing projektbanner" loading="lazy"></picture>
             </a>
             <div class="cv-project-top"><span class="cv-project-number">04 / 04</span><span class="cv-project-type">GRUPPROJEKT · EDGE / IOT</span></div>
             <h3>Edge Computing Project – Smart Grow</h3>
