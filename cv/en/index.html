@@ -23,7 +23,7 @@
   <title>CV – Erfan Tahmasebi | English</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap" media="screen">
   <link rel="stylesheet" href="../../cv/cv-monochrome.css?v=1" media="screen">
-  <link rel="stylesheet" href="./portfolio-screen.css?v=1" media="screen">
+  <link rel="stylesheet" href="./portfolio-screen.css?v=2">
 </head>
 <body class="cv-monochrome">
   <div class="cv-shell">
@@ -114,8 +114,28 @@
           </article>
 
           <article class="cv-project">
-            <a class="cv-project-banner" href="../../assets/project-banners/fastapi-mono.svg" target="_blank" rel="noopener noreferrer">
-              <picture><source media="screen" srcset="../../assets/project-banners/fastapi-mono.svg" width="480" height="144"><img src="../../assets/project-banners/fastapi-ml-serving.svg?v=395a86" alt="FastAPI Docker ML Serving project banner" loading="lazy"></picture>
+            <figure class="docker-size-chart" aria-labelledby="docker-size-caption">
+            <figcaption id="docker-size-caption">
+              <strong class="benchmark-title">Docker image size</strong>
+              <span class="benchmark-subtitle">Uncompressed size</span>
+            </figcaption>
+            <div class="benchmark-bars">
+              <div class="benchmark-row">
+                <span>Before</span>
+                <strong>Approx. 620 MB</strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+              <div class="benchmark-row benchmark-after">
+                <span>After</span>
+                <strong>Approx. 378 MB</strong>
+                <div class="benchmark-track" aria-hidden="true"><div class="benchmark-bar"></div></div>
+              </div>
+            </div>
+            <p class="benchmark-result"><strong>39% smaller in the project benchmark</strong></p>
+            <a class="benchmark-source" href="https://github.com/LeoLindqvist123/ci-cd-pipeline/pull/38">See the team project benchmark (PR #38) ↗</a>
+          </figure>
+            <a class="cv-project-banner cv-original-fastapi-print" href="../../assets/project-banners/fastapi-ml-serving.svg?v=395a86" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/project-banners/fastapi-ml-serving.svg?v=395a86" alt="FastAPI Docker ML Serving project banner" loading="lazy">
             </a>
             <div class="cv-project-top"><span class="cv-project-number">02 / 04</span><span class="cv-project-type">CUSTOMER CHURN · MLOPS</span></div>
             <h3>FastAPI Docker ML Serving</h3>
