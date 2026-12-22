@@ -109,3 +109,73 @@ body.cv-look .site-header > :is(.language-toggle, .menu-button):hover {
 body.cv-look .site-header > :is(.language-toggle, .menu-button):focus-visible {
   outline-color: #000;
 }
+
+/* Complete the monochrome treatment: structural borders stay light gray,
+   emphasis and icons are black, and existing project art is rendered in grayscale. */
+body.cv-look {
+  --brand-primary: #000;
+  --brand-ink: #000;
+  --brand-tint: #fff;
+  --brand-line: #d7d7d7;
+  --accent: #000;
+  --accent-cyan: #000;
+  --accent-text: #000;
+  --blue: #000;
+  --cyan: #000;
+  --violet: #000;
+  --gradient: #000;
+  --polish-gradient: #000;
+  --line: #dedede;
+  --border: #dedede;
+}
+body.cv-look .site-header,
+body.cv-look #main :is(section, .band, .cv-panel-minimal, .skill-grid article, .journey-list article),
+body.cv-look #main #top :is(.flow-card, .flow-steps li),
+body.cv-look #main #projects :is(.project, .project-featured, .project-banner),
+body.cv-look #main #contact .contact-link {
+  border-color: #d7d7d7 !important;
+  box-shadow: none !important;
+}
+body.cv-look #main #projects .project-featured {
+  box-shadow: inset 0 3px 0 #000 !important;
+}
+body.cv-look #main :is(.focus span, .skill-grid article, .github-project-grid .project)::before,
+body.cv-look #main #top :is(.eyebrow span, .pulse) {
+  background: #000 !important;
+  color: #000 !important;
+  box-shadow: none !important;
+}
+body.cv-look #main #contact .contact-link > svg,
+body.cv-look #main #top .flow-check {
+  color: #000 !important;
+}
+body.cv-look #main #projects .project-banner :is(picture, img) {
+  background-color: #fff;
+}
+body.cv-look #main #projects .project-banner img {
+  filter: grayscale(1);
+}
+body.cv-look #main #projects :is(.project-index, .tag, .tech-badges b),
+body.cv-look #main #top :is(.flow-number, .flow-card-bottom span, .eyebrow),
+body.cv-look #main :is(#top, #cv) .button {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #c8c8c8 !important;
+  box-shadow: none !important;
+}
+body.cv-look #main :is(#top, #cv) .button.primary {
+  border-color: #000 !important;
+}
+body.cv-look #main :is(#top, #cv) .button:hover {
+  background: #f2f2f2 !important;
+  border-color: #000 !important;
+}
+body.cv-look #main #projects .text-link,
+body.cv-look #main #projects .text-link:hover {
+  border-bottom-color: #a0a0a0 !important;
+}
+body.cv-look #main :is(a, button):focus-visible,
+body.cv-look .site-header :is(a, button):focus-visible { outline-color: #000 !important; }
+body.cv-look #main :is(#skills .skill-grid article, #projects .project, #contact .contact-link):is(:hover, :focus-within) {
+  border-color: #000 !important;
+}
