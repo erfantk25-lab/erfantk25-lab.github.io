@@ -77,3 +77,12 @@ body.cv-look #main #top .flow-orbit {
   display: none !important;
 }
 body.cv-look #main #top .flow-card-footnote { color: #000 !important; }
+
+/* Open Sans Bold wordmark, paired with the outlined monochrome ET mark. */
+body.cv-look :is(.site-header, footer) .logo {
+  color: #000 !important;
+  font-family: var(--cv-font) !important;
+  font-weight: 700;
+}
+body.cv-look .site-header .logo img,
+body.cv-look footer .logo img { filter: none; }

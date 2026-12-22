@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">ET – Erfan Tahmasebi</title>
+  <rect x="5" y="5" width="118" height="118" rx="26" fill="#fff" stroke="#000" stroke-width="4"/>
+  <!-- Letter outlines: Open Sans Bold (700). -->
+  <g fill="#000" transform="translate(14.58349 93.46449) scale(0.0403071 -0.0403071)">
+    <path transform="translate(0 0)" d="M1026 0H184V1462H1026V1208H494V887H989V633H494V256H1026Z"/>
+    <path transform="translate(1123 0)" d="M748 0H438V1204H41V1462H1145V1204H748Z"/>
+  </g>
+</svg>
