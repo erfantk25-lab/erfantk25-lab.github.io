@@ -1,0 +1,61 @@
+/* Portfolio typography shared with the one-page CV. Only the home page loads
+   this layer; the separate web CV and its print stylesheet stay intact. */
+:root {
+  --cv-font: "Open Sans", Arial, sans-serif;
+  --body: var(--cv-font);
+  --heading: var(--cv-font);
+  --mono: var(--cv-font);
+  --ink: #000;
+  --text: #000;
+  --muted: #000;
+  --muted-soft: #000;
+  --brand-ink: #000;
+  --accent-text: #000;
+}
+body.cv-look {
+  background: #fff !important;
+  color: #000 !important;
+  font-family: var(--cv-font);
+}
+/* Keep the existing layout and artwork. Match readable HTML text, not the
+   embedded screenshots, brand marks, or diagrams. */
+body.cv-look #main :is(h1, h2, h3, p, a, span, li, strong, small, b, figcaption, em, .project-index, .journey-date),
+body.cv-look .site-header :is(.logo, .logo span, button),
+body.cv-look .site-header #site-nav a,
+body.cv-look .site-header #site-nav a:is(:hover, [aria-current]),
+body.cv-look footer :is(.logo, p, a) {
+  color: #000 !important;
+  font-family: var(--cv-font) !important;
+}
+body.cv-look #main :is(h1, h2, h3) { font-weight: 700 !important; }
+body.cv-look #main :is(h1, h2, h3) em {
+  color: inherit !important;
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  font-style: normal;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body.cv-look #main #top.hero {
+  background: linear-gradient(135deg, #fff, #f8f9fb) !important;
+  border-color: #d9dce1 !important;
+}
+body.cv-look #main #top .hero-actions .button.primary,
+body.cv-look #main #cv .cv-actions .button.primary,
+body.cv-look #main #projects .project-featured-copy .project-index {
+  background: #e9eff7 !important;
+  border-color: #9caec6 !important;
+  color: #000 !important;
+}
+body.cv-look #main :is(#top, #cv) .button.primary:hover {
+  background: #dce5f1 !important;
+  border-color: #395a86 !important;
+}
+body.cv-look #main #contact {
+  background: #fff !important;
+  border-top-color: #d9dce1;
+}
+body.cv-look #main #contact .contact-link > strong {
+  color: #000 !important;
+  overflow-wrap: anywhere;
+}
