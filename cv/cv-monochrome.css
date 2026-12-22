@@ -122,3 +122,11 @@
   body.cv-monochrome .cv-shell .cv-hero h1 { letter-spacing: -.045em !important; }
   body.cv-monochrome .cv-nav a { white-space: normal; }
 }
+
+/* The home page lead is one step larger than its regular body copy. */
+@media screen {
+  body.cv-monochrome .cv-shell .cv-summary { font-size: 17px !important; }
+}
+@media screen and (max-width: 620px) {
+  body.cv-monochrome .cv-shell .cv-summary { font-size: 15px !important; }
+}
