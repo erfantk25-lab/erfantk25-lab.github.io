@@ -215,3 +215,15 @@ body.cv-look #main #projects .docker-size-chart {
 .docker-size-chart .benchmark-after .benchmark-bar { width: 60.97%; background: #000; }
 .docker-size-chart .benchmark-result { margin: 0 0 5px; font-size: 15px; }
 .docker-size-chart .benchmark-source { font-size: 13px; text-decoration: underline; text-underline-offset: .2em; }
+
+/* Consistent, text-free art: the accessible project title remains in HTML. */
+body.cv-look #main #projects .project-thumbnail,
+body.cv-look #main #projects .project-thumbnail img {
+  aspect-ratio: 10 / 3;
+}
+body.cv-look #main #projects .project-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
